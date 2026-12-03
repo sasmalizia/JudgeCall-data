@@ -1,0 +1,83 @@
+{
+ "files": {
+  "cards.json": {
+   "bytes": 1525875,
+   "sha256": "cb598e1eb96bcc555e23dd7f8b31a5c089406ee842cc8ab378f3dc7e5c41f53f"
+  },
+  "comprehensive_rules.json": {
+   "bytes": 70852,
+   "sha256": "e17ab32f097c4252dfaa8e864f96dfd1247f6c6a6ad6b437529b40b5be778dab"
+  },
+  "errata.json": {
+   "bytes": 81609,
+   "sha256": "ed8ec7b06499033aac82e06987e05bd88307fa04d770415d79905723fdd0c67d"
+  },
+  "faq.json": {
+   "bytes": 380595,
+   "sha256": "bf506a557d7aa187745e6357886505873a384e3e3749899f6c2b79ff3d9f61a5"
+  },
+  "sets.json": {
+   "bytes": 4838,
+   "sha256": "83c1f293ba213ce6e883d08d3ae2d9877814ce2f9b7a92c155dbaa68bb9aea6d"
+  },
+  "tournament_rules.json": {
+   "bytes": 105241,
+   "sha256": "e8a1f29486aa33bd383fb424ced9dfbce79b43c9e67f8127a28c5cd73efca241"
+  }
+ },
+ "generated": "2026-12-03T22:22:59Z",
+ "schema": 1,
+ "sources": {
+  "faq_op15-eb04.pdf": "20260313",
+  "qa_eb01.pdf": "20240419",
+  "qa_eb02.pdf": "20250425",
+  "qa_eb03.pdf": "20261120",
+  "qa_eb05.pdf": "20261106",
+  "qa_op01.pdf": "20240405",
+  "qa_op02.pdf": "20240405",
+  "qa_op03.pdf": "20240405",
+  "qa_op04.pdf": "20240405",
+  "qa_op05.pdf": "20261120",
+  "qa_op06.pdf": "20240419",
+  "qa_op07.pdf": "20250228",
+  "qa_op08.pdf": "20240830",
+  "qa_op09.pdf": "20261120",
+  "qa_op10.pdf": "20250228",
+  "qa_op11.pdf": "20250523",
+  "qa_op12.pdf": "20260206",
+  "qa_op13.pdf": "20260206",
+  "qa_op14_eb04.pdf": "20260626",
+  "qa_op16.pdf": "20261030",
+  "qa_op17.pdf": "20261120",
+  "qa_op18.pdf": "20261120",
+  "qa_prb01.pdf": "20261120",
+  "qa_prb02.pdf": "20250919",
+  "qa_promotion-cards.pdf": "20260206",
+  "qa_rules.pdf": "20250228",
+  "qa_st-01-st-04.pdf": "20261120",
+  "qa_st-05.pdf": "20230127",
+  "qa_st-06.pdf": "20230303",
+  "qa_st-07.pdf": "20230609",
+  "qa_st-08.pdf": "20230728",
+  "qa_st-09.pdf": "20230728",
+  "qa_st-10.pdf": "20240405",
+  "qa_st-11.pdf": "20240119",
+  "qa_st-12.pdf": "20240301",
+  "qa_st-13.pdf": "20240405",
+  "qa_st-14.pdf": "20240802",
+  "qa_st-15-20.pdf": "20241011",
+  "qa_st-21.pdf": "20250228",
+  "qa_st-22.pdf": "20250822",
+  "qa_st-23-28.pdf": "20250530",
+  "qa_st-29.pdf": "20260109",
+  "qa_st-30.pdf": "20261120",
+  "qa_st-31.pdf": "20260717",
+  "qa_st-32.pdf": "20260717",
+  "qa_st-33.pdf": "20260717",
+  "qa_st-34.pdf": "20260821",
+  "qa_st-35.pdf": "20260717",
+  "qa_st-36.pdf": "20260717",
+  "rule_comprehensive.pdf": "20260828",
+  "tournament_rules_manual.pdf": "20260116"
+ }
+}

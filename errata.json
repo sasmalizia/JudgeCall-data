@@ -1,0 +1,1192 @@
+[
+ {
+  "date": "May 16, 2025",
+  "cardNo": "OP07-097",
+  "name": "Vegapunk",
+  "parallel": false,
+  "oldText": "This Leader cannot attack.\n[Activate: Main] [Once Per Turn] You may rest 1 of your DON!! cards Select up to 1 {Egghead} typSelectup to 1 {Egghead} type card with a cost of 5 or less from your hand and play it or add it to the top of your Life cards face-up.",
+  "newText": "This Leader cannot attack.\n[Activate: Main] [Once Per Turn] You may rest 1 of your DON!! cards: Select up to 1 {Egghead} type card with a cost of 5 or less from your hand and play it or add it to the top of your Life cards face-up.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "December 13, 2024",
+  "cardNo": "OP09-058",
+  "name": "Special Muggy Ball",
+  "parallel": false,
+  "oldText": "[Main] Return up to 1 of your opponent's Characters with a cost of 6 or less to the owner's hand.",
+  "newText": "[Main] Your opponent chooses 1 of their Character with a cost of 6 or less and return to the owner's hand.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "December 6, 2024",
+  "cardNo": "OP06-034",
+  "name": "Hyouzou",
+  "parallel": false,
+  "oldText": "Fish-Man",
+  "newText": "Merfolk",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "August 16, 2024",
+  "cardNo": "ST14-014",
+  "name": "Gum-Gum Giant Rifle",
+  "parallel": false,
+  "oldText": "[Counter] If you have a Character with a cost of 8 or more, up to 1 of your Leader or Character cards gains +3000 power during this battle.\n[Trigger] Add up to 1 of your Character cards with a cost of 2 or less from your trash to your hand.",
+  "newText": "[Counter] If there is a Character with a cost of 8 or more, up to 1 of your Leader or Character cards gains +3000 power during this battle.\n[Trigger] Add up to 1 of your Character cards with a cost of 2 or less from your trash to your hand.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "December 8, 2023",
+  "cardNo": "OP05-032",
+  "name": "Pica",
+  "parallel": false,
+  "oldText": "[End of Your Turn] ①: Set this Character as active.[Once Per Turn] If this Character would be K.O.'d, you may rest up to 1 of your Characters with a cost of 3 or more other than [Pica] instead.",
+  "newText": "[End of Your Turn] ①: Set this Character as active.[Once Per Turn] If this Character would be K.O.'d, you may rest 1 of your Characters with a cost of 3 or more other than [Pica] instead.",
+  "note": "This is an image of the unfixed card. (Not the corrected errata)",
+  "alsoParallel": false
+ },
+ {
+  "date": "July 14, 2023",
+  "cardNo": "OP03-054",
+  "name": "Usopp's Rubber Band of Doom!!!",
+  "parallel": false,
+  "oldText": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, you may trash 1 card from the top of your deck.\n[Trigger] You may draw 1 card and trash 1 card from the top of your deck.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, you may trash 1 card from the top of your deck.\n[Trigger] Draw 1 card and you may trash 1 card from the top of your deck.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "July 14, 2023",
+  "cardNo": "OP03-047",
+  "name": "Zeff",
+  "parallel": false,
+  "oldText": "[DON!! x1] When this Character's attack deals damage to your opponent's Life, you may trash 7 cards from the top of your deck.\n[On Play] You may return up to 1 Character with a cost of 3 or less to the owner's hand, and trash 2 cards from the top of your deck.",
+  "newText": "[DON!! x1] When this Character's attack deals damage to your opponent's Life, you may trash 7 cards from the top of your deck.\n[On Play] Return up to 1 Character with a cost of 3 or less to the owner's hand, and you may trash 2 cards from the top of your deck.",
+  "note": "",
+  "alsoParallel": true
+ },
+ {
+  "date": "April 21, 2023",
+  "cardNo": "OP02-071",
+  "name": "Magellan",
+  "parallel": false,
+  "oldText": "[Your Turn] [Once Per Turn] When a DON!! card on your field is returned to your DON!! deck, this Leader gains +1000 power during this turn.",
+  "newText": "[Your Turn] [Once Per Turn] When a DON!! card on the field is returned to your DON!! deck, this Leader gains +1000 power during this turn.",
+  "note": "",
+  "alsoParallel": true
+ },
+ {
+  "date": "March 31, 2023",
+  "cardNo": "ST02-013",
+  "name": "Eustass\"Captain\"Kid",
+  "parallel": false,
+  "oldText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [End of Your Turn] Set this card as active.",
+  "newText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [End of Your Turn] Set this Character as active.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "March 3, 2023",
+  "cardNo": "OP02-002",
+  "name": "Monkey.D.Garp",
+  "parallel": false,
+  "oldText": "[Your Turn] When this Leader or 1 of your Characters is given a DON!! card, give up to 1 of your opponent's Characters with a cost of 7 or less −1 cost during this turn.",
+  "newText": "[Your Turn] When this Leader or any of your Characters is given a DON!! card, give up to 1 of your opponent's Characters with a cost of 7 or less −1 cost during this turn.",
+  "note": "",
+  "alsoParallel": true
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-016",
+  "name": "Nami",
+  "parallel": false,
+  "oldText": "[On Play] Look at 5 cards from the top of your deck; reveal 1 {Straw Hat Crew} type Character card other than [Nami] and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "newText": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Straw Hat Crew} type card other than [Nami] and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": true
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-002",
+  "name": "Trafalgar Law",
+  "parallel": false,
+  "oldText": "[Activate: Main] [Once Per Turn] ➁ (You may rest the specified number of DON!! cards in your cost area.): If you have 5 Characters, return 1 of your Characters to your hand. Then, play 1 Character with a cost of 5 or less from your hand that is a different color than the returned Character.",
+  "newText": "[Activate: Main] [Once Per Turn] ➁ (You may rest the specified number of DON!! cards in your cost area.): If you have 5 Characters, return 1 of your Characters to the owner's hand. Then, play up to 1 Character with a cost of 5 or less from your hand that is a different color than the returned Character.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-002",
+  "name": "Trafalgar Law (Parallel)",
+  "parallel": true,
+  "oldText": "[Activate: Main] [Once Per Turn] ➁ (You may rest the specified number of DON!! cards in your cost area.): If you have 5 Characters, return 1 of your Characters to your hand. Then, play 1 Character with a cost of 5 or less from your hand that is a different color than the returned Character.",
+  "newText": "[Activate: Main] [Once Per Turn] ➁ (You may rest the specified number of DON!! cards in your cost area.): If you have 5 Characters, return 1 of your Characters to the owner's hand. Then, play up to 1 Character with a cost of 5 or less from your hand that is a different color than the returned Character.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-003",
+  "name": "Monkey.D.Luffy",
+  "parallel": false,
+  "oldText": "[Activate: Main] [Once Per Turn] ➃ (You may rest the specified number of DON!! cards in your cost area.): Set 1 of your {Supernovas} or {Straw Hat Crew} type Character cards with a cost of 5 or less as active. It gains +1000 power during this turn.",
+  "newText": "[Activate: Main] [Once Per Turn] ➃ (You may rest the specified number of DON!! cards in your cost area.): Set up to 1 of your {Supernovas} or {Straw Hat Crew} type Character cards with a cost of 5 or less as active. It gains +1000 power during this turn.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-003",
+  "name": "Monkey.D.Luffy (Parallel)",
+  "parallel": true,
+  "oldText": "[Activate: Main] [Once Per Turn] ➃ (You may rest the specified number of DON!! cards in your cost area.): Set 1 of your {Supernovas} or {Straw Hat Crew} type Character cards with a cost of 5 or less as active. It gains +1000 power during this turn.",
+  "newText": "[Activate: Main] [Once Per Turn] ➃ (You may rest the specified number of DON!! cards in your cost area.): Set up to 1 of your {Supernovas} or {Straw Hat Crew} type Character cards with a cost of 5 or less as active. It gains +1000 power during this turn.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-005",
+  "name": "Uta",
+  "parallel": false,
+  "oldText": "[On Play] Add 1 red Character card other than [Uta] with a cost of 3 or less from your trash to your hand.",
+  "newText": "[On Play] Add up to 1 red Character card other than [Uta] with a cost of 3 or less from your trash to your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-006",
+  "name": "Otama",
+  "parallel": false,
+  "oldText": "[On Play] Give 1 of your opponent's Characters −2000 power during this turn.",
+  "newText": "[On Play] Give up to 1 of your opponent's Characters −2000 power during this turn.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-007",
+  "name": "Caribou",
+  "parallel": false,
+  "oldText": "[On K.O.] K.O. 1 of your opponent's Characters with 4000 power or less.",
+  "newText": "[On K.O.] K.O. up to 1 of your opponent's Characters with 4000 power or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-014",
+  "name": "Jinbe",
+  "parallel": false,
+  "oldText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [On Block] Play 1 red Character card with a cost of 2 or less from your hand.",
+  "newText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [On Block] Play up to 1 red Character card with a cost of 2 or less from your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-015",
+  "name": "Tony Tony.Chopper",
+  "parallel": false,
+  "oldText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Add 1 {Straw Hat Crew} type Character card other than [Tony Tony.Chopper] with a cost of 4 or less from your trash to your hand.",
+  "newText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Add up to 1 {Straw Hat Crew} type Character card other than [Tony Tony.Chopper] with a cost of 4 or less from your trash to your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-016",
+  "name": "Nami (Parallel)",
+  "parallel": true,
+  "oldText": "[On Play] Look at 5 cards from the top of your deck; reveal 1 {Straw Hat Crew} type Character card other than [Nami] and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "newText": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Straw Hat Crew} type card other than [Nami] and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-017",
+  "name": "Nico Robin",
+  "parallel": false,
+  "oldText": "[DON!! x1] [When Attacking] K.O. 1 of your opponent's Characters with 3000 power or less.",
+  "newText": "[DON!! x1] [When Attacking] K.O. up to 1 of your opponent's Characters with 3000 power or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-020",
+  "name": "Hyogoro",
+  "parallel": false,
+  "oldText": "[Activate: Main] You may rest this Character: Your Leader or 1 of your Characters gains +2000 power during this turn.",
+  "newText": "[Activate: Main] You may rest this Character: Up to 1 of your Leader or Character cards gains +2000 power during this turn.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-026",
+  "name": "Gum-Gum Fire-Fist Pistol Red Hawk",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +4000 power during this battle. Then, K.O. 1 of your opponent's Characters with 4000 power or less.\n[Trigger] Give your opponent's Leader or 1 of their Characters −10000 power during this turn.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, K.O. up to 1 of your opponent's Characters with 4000 power or less.\n[Trigger] Give up to 1 of your opponent's Leader or Character cards −10000 power during this turn.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-027",
+  "name": "Round Table",
+  "parallel": false,
+  "oldText": "[Main] Give 1 of your opponent's Characters −10000 power during this turn.",
+  "newText": "[Main] Give up to 1 of your opponent's Characters −10000 power during this turn.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-028",
+  "name": "Green Star Rafflesia",
+  "parallel": false,
+  "oldText": "[Counter] Give your opponent's Leader or 1 of their Characters −2000 power during this turn.\n[Trigger] Activate this card's [Counter] effect.",
+  "newText": "[Counter] Give up to 1 of your opponent's Leader or Character cards −2000 power during this turn.\n[Trigger] Activate this card's [Counter] effect.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-029",
+  "name": "Radical Beam!!",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +2000 power during this battle. Then, if you have 2 or less Life cards, that card gains an additional +2000 power.\n[Trigger] Your Leader or 1 of your Characters gains +1000 power during this turn.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, if you have 2 or less Life cards, that card gains an additional +2000 power.\n[Trigger] Up to 1 of your Leader or Character cards gains +1000 power during this turn.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-030",
+  "name": "In Two Years!! At the Sabaody Archipelago!!",
+  "parallel": false,
+  "oldText": "[Main] Look at 5 cards from the top of your deck; reveal 1 {Straw Hat Crew} type Character card and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[Trigger] Activate this card's [Main] effect.",
+  "newText": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 {Straw Hat Crew} type Character card and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[Trigger] Activate this card's [Main] effect.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-033",
+  "name": "Izo",
+  "parallel": false,
+  "oldText": "[On Play] Rest 1 of your opponent's Characters with a cost of 4 or less.",
+  "newText": "[On Play] Rest up to 1 of your opponent's Characters with a cost of 4 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-034",
+  "name": "Inuarashi",
+  "parallel": false,
+  "oldText": "[DON!! x2] [When Attacking] Set 1 of your DON!! cards as active.",
+  "newText": "[DON!! x2] [When Attacking] Set up to 1 of your DON!! cards as active.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-034",
+  "name": "Inuarashi (Parallel)",
+  "parallel": true,
+  "oldText": "[DON!! x2] [When Attacking] Set 1 of your DON!! cards as active.",
+  "newText": "[DON!! x2] [When Attacking] Set up to 1 of your DON!! cards as active.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-035",
+  "name": "Okiku",
+  "parallel": false,
+  "oldText": "[DON!! x1] [When Attacking] [Once Per Turn] Rest 1 of your opponent's Characters with a cost of 5 or less.",
+  "newText": "[DON!! x1] [When Attacking] [Once Per Turn] Rest up to 1 of your opponent's Characters with a cost of 5 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-038",
+  "name": "Kanjuro",
+  "parallel": false,
+  "oldText": "[DON!! x1] [When Attacking] K.O. 1 of your opponent's rested Characters with a cost of 2 or less.\n[On K.O.] Your opponent chooses 1 card from your hand; trash that card.",
+  "newText": "[DON!! x1] [When Attacking] K.O. up to 1 of your opponent's rested Characters with a cost of 2 or less.\n[On K.O.] Your opponent chooses 1 card from your hand; trash that card.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-040",
+  "name": "Kin'emon",
+  "parallel": false,
+  "oldText": "[On Play] If your Leader is [Kouzuki Oden], play 1 {The Akazaya Nine} type Character card with a cost of 3 or less from your hand.\n[DON!! x1] [When Attacking] [Once Per Turn] Set 1 of your {The Akazaya Nine} type Character cards with a cost of 3 or less as active.",
+  "newText": "[On Play] If your Leader is [Kouzuki Oden], play up to 1 {The Akazaya Nine} type Character card with a cost of 3 or less from your hand.\n[DON!! x1] [When Attacking] [Once Per Turn] Set up to 1 of your {The Akazaya Nine} type Character cards with a cost of 3 or less as active.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-040",
+  "name": "Kin'emon (Parallel)",
+  "parallel": true,
+  "oldText": "[On Play] If your Leader is [Kouzuki Oden], play 1 {The Akazaya Nine} type Character card with a cost of 3 or less from your hand.\n[DON!! x1] [When Attacking] [Once Per Turn] Set 1 of your {The Akazaya Nine} type Character cards with a cost of 3 or less as active.",
+  "newText": "[On Play] If your Leader is [Kouzuki Oden], play up to 1 {The Akazaya Nine} type Character card with a cost of 3 or less from your hand.\n[DON!! x1] [When Attacking] [Once Per Turn] Set up to 1 of your {The Akazaya Nine} type Character cards with a cost of 3 or less as active.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-041",
+  "name": "Kouzuki Momonosuke",
+  "parallel": false,
+  "oldText": "[Activate: Main] ➀ (You may rest the specified number of DON!! cards in your cost area) You may rest this Character: Look at 5 cards from the top of your deck; reveal 1 {Land of Wano} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "newText": "[Activate: Main] ➀ (You may rest the specified number of DON!! cards in your cost area) You may rest this Character: Look at 5 cards from the top of your deck; reveal up to 1 {Land of Wano} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-042",
+  "name": "Komurasaki",
+  "parallel": false,
+  "oldText": "[On Play] ③ (You may rest the specified number of DON!! cards in your cost area.): If your Leader is [Kouzuki Oden], set 1 of your {Land of Wano} type Character cards with a cost of 3 or less as active.",
+  "newText": "[On Play] ③ (You may rest the specified number of DON!! cards in your cost area.): If your Leader is [Kouzuki Oden], set up to 1 of your {Land of Wano} type Character cards with a cost of 3 or less as active.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-044",
+  "name": "Shachi",
+  "parallel": false,
+  "oldText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] If you don't have [Penguin], play 1 [Penguin] from your hand.",
+  "newText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] If you don't have [Penguin], play up to 1 [Penguin] from your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-047",
+  "name": "Trafalgar Law",
+  "parallel": false,
+  "oldText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] You may return 1 Character to your hand: Play 1 Character card with a cost of 3 or less from your hand.",
+  "newText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] You may return 1 of your Characters to the owner's hand: Play up to 1 Character card with a cost of 3 or less from your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-047",
+  "name": "Trafalgar Law (Parallel)",
+  "parallel": true,
+  "oldText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] You may return 1 Character to your hand: Play 1 Character card with a cost of 3 or less from your hand.",
+  "newText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] You may return 1 of your Characters to the owner's hand: Play up to 1 Character card with a cost of 3 or less from your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-048",
+  "name": "Nekomamushi",
+  "parallel": false,
+  "oldText": "[On Play] Rest 1 of your opponent's Characters with a cost of 3 or less.",
+  "newText": "[On Play] Rest up to 1 of your opponent's Characters with a cost of 3 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-048",
+  "name": "Nekomamushi (Parallel)",
+  "parallel": true,
+  "oldText": "[On Play] Rest 1 of your opponent's Characters with a cost of 3 or less.",
+  "newText": "[On Play] Rest up to 1 of your opponent's Characters with a cost of 3 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-049",
+  "name": "Bepo",
+  "parallel": false,
+  "oldText": "[DON!! x1] [When Attacking] Play 1 {Heart Pirates} type card other than [Bepo] with a cost of 4 or less from your hand.",
+  "newText": "[DON!! x1] [When Attacking] Play up to 1 {Heart Pirates} type Character card other than [Bepo] with a cost of 4 or less from your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-050",
+  "name": "Penguin",
+  "parallel": false,
+  "oldText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] If you don't have [Shachi], play 1 [Shachi] from your hand.",
+  "newText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] If you don't have [Shachi], play up to 1 [Shachi] from your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-051",
+  "name": "Eustass\"Captain\"Kid",
+  "parallel": false,
+  "oldText": "[DON!! x1] [Opponent's Turn] If this Character is rested, your opponent cannot attack any Character other than [Eustass\"Captain\"Kid].\n[Activate: Main] [Once Per Turn] You may rest this Character: Play 1 Character card with a cost of 3 or less from your hand.",
+  "newText": "[DON!! x1] [Opponent's Turn] If this Character is rested, your opponent cannot attack any card other than the Character [Eustass\"Captain\"Kid].\n[Activate: Main] [Once Per Turn] You may rest this Character: Play up to 1 Character card with a cost of 3 or less from your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-051",
+  "name": "Eustass\"Captain\"Kid (Parallel)",
+  "parallel": true,
+  "oldText": "[DON!! x1] [Opponent's Turn] If this Character is rested, your opponent cannot attack any Character other than [Eustass\"Captain\"Kid].\n[Activate: Main] [Once Per Turn] You may rest this Character: Play 1 Character card with a cost of 3 or less from your hand.",
+  "newText": "[DON!! x1] [Opponent's Turn] If this Character is rested, your opponent cannot attack any card other than the Character [Eustass\"Captain\"Kid].\n[Activate: Main] [Once Per Turn] You may rest this Character: Play up to 1 Character card with a cost of 3 or less from your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-054",
+  "name": "X.Drake",
+  "parallel": false,
+  "oldText": "[On Play] K.O. 1 of your opponent's rested Characters with a cost of 4 or less.",
+  "newText": "[On Play] K.O. up to 1 of your opponent's rested Characters with a cost of 4 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-056",
+  "name": "Demon Face",
+  "parallel": false,
+  "oldText": "[Main] K.O. 2 of your opponent's rested Characters with a cost of 5 or less.",
+  "newText": "[Main] K.O. up to 2 of your opponent's rested Characters with a cost of 5 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-057",
+  "name": "Paradise Waterfall",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +2000 power during this battle. Then, set 1 of your Characters as active.\n[Trigger] K.O. 1 of your opponent's rested Characters with a cost of 4 or less.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, set up to 1 of your Characters as active.\n[Trigger] K.O. up to 1 of your opponent's rested Characters with a cost of 4 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-058",
+  "name": "Punk Gibson",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +4000 power during this battle. Then, rest 1 of your opponent's Characters with a cost of 4 or less.\n[Trigger] Rest 1 of your opponent's Characters.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, rest up to 1 of your opponent's Characters with a cost of 4 or less.\n[Trigger] Rest up to 1 of your opponent's Characters.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-059",
+  "name": "BE-BENG!!",
+  "parallel": false,
+  "oldText": "[Main] You may trash 1 {Land of Wano} type card from your hand: Set 1 of your {Land of Wano} type Character cards with a cost of 3 or less as active.",
+  "newText": "[Main] You may trash 1 {Land of Wano} type card from your hand: Set up to 1 of your {Land of Wano} type Character cards with a cost of 3 or less as active.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-061",
+  "name": "Kaido",
+  "parallel": false,
+  "oldText": "[DON!! x1] [Your Turn] [Once Per Turn] When your opponent's Character is K.O.'d, add 1 card from your DON!! deck and set it as active.",
+  "newText": "[DON!! x1] [Your Turn] [Once Per Turn] When your opponent's Character is K.O.'d, add up to 1 DON!! card from your DON!! deck and set it as active.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-061",
+  "name": "Kaido (Parallel)",
+  "parallel": true,
+  "oldText": "[DON!! x1] [Your Turn] [Once Per Turn] When your opponent's Character is K.O.'d, add 1 card from your DON!! deck and set it as active.",
+  "newText": "[DON!! x1] [Your Turn] [Once Per Turn] When your opponent's Character is K.O.'d, add up to 1 DON!! card from your DON!! deck and set it as active.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-063",
+  "name": "Arlong",
+  "parallel": false,
+  "oldText": "[DON!! x1] [Activate: Main] You may rest this Character: Choose 1 card from your opponent's hand; your opponent reveals that card. If the revealed card is an Event, place 1 card from your opponent's Life area at the bottom of the owner's deck.",
+  "newText": "[DON!! x1] [Activate: Main] You may rest this Character: Choose 1 card from your opponent's hand; your opponent reveals that card. If the revealed card is an Event, place up to 1 card from your opponent's Life area at the bottom of the owner's deck.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-064",
+  "name": "Alvida",
+  "parallel": false,
+  "oldText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Return 1 of your opponent's Characters with a cost of 3 or less to the owner's hand.",
+  "newText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Return up to 1 of your opponent's Characters with a cost of 3 or less to the owner's hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-064",
+  "name": "Alvida (Parallel)",
+  "parallel": true,
+  "oldText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Return 1 of your opponent's Characters with a cost of 3 or less to the owner's hand.",
+  "newText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Return up to 1 of your opponent's Characters with a cost of 3 or less to the owner's hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-069",
+  "name": "Caesar Clown",
+  "parallel": false,
+  "oldText": "[On K.O.] Play 1 [Smiley] from your deck, then shuffle your deck.",
+  "newText": "[On K.O.] Play up to 1 [Smiley] from your deck, then shuffle your deck.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-070",
+  "name": "Dracule Mihawk",
+  "parallel": false,
+  "oldText": "[On Play] Place 1 Character with a cost of 7 or less at the bottom of the owner's deck.",
+  "newText": "[On Play] Place up to 1 Character with a cost of 7 or less at the bottom of the owner's deck.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-070",
+  "name": "Dracule Mihawk (Parallel)",
+  "parallel": true,
+  "oldText": "[On Play] Place 1 Character with a cost of 7 or less at the bottom of the owner's deck.",
+  "newText": "[On Play] Place up to 1 Character with a cost of 7 or less at the bottom of the owner's deck.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-071",
+  "name": "Jinbe",
+  "parallel": false,
+  "oldText": "[On Play] Place 1 Character with a cost of 3 or less at the bottom of the owner's deck.\n[Trigger] Play this card.",
+  "newText": "[On Play] Place up to 1 Character with a cost of 3 or less at the bottom of the owner's deck.\n[Trigger] Play this card.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-074",
+  "name": "Bartholomew Kuma",
+  "parallel": false,
+  "oldText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] Play 1 [Pacifista] with a cost of 4 or less from your hand.",
+  "newText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] Play up to 1 [Pacifista] with a cost of 4 or less from your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-079",
+  "name": "Ms. All Sunday",
+  "parallel": false,
+  "oldText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] If your Leader has the {Baroque Works} type, add 1 Event from your trash to your hand.",
+  "newText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] If your Leader has the {Baroque Works} type, add up to 1 Event from your trash to your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-084",
+  "name": "Mr.2.Bon.Kurei(Bentham)",
+  "parallel": false,
+  "oldText": "[DON!! x1] [When Attacking] Look at 5 cards from the top of your deck; reveal 1 {Baroque Works} type Event card and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "newText": "[DON!! x1] [When Attacking] Look at 5 cards from the top of your deck; reveal up to 1 {Baroque Works} type Event card and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-085",
+  "name": "Mr.3(Galdino)",
+  "parallel": false,
+  "oldText": "[On Play] If your Leader has the {Baroque Works} type, select 1 of your opponent's Characters with a cost of 4 or less. The selected Character cannot attack until the end of your opponent's next turn.",
+  "newText": "[On Play] If your Leader has the {Baroque Works} type, select up to 1 of your opponent's Characters with a cost of 4 or less. The selected Character cannot attack until the end of your opponent's next turn.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-086",
+  "name": "Overheat",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +4000 power during this battle. Then, return 1 active Character with a cost of 3 or less to the owner's hand.\n[Trigger] Return 1 card with a cost of 4 or less to the owner's hand.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, return up to 1 active Character with a cost of 3 or less to the owner's hand.\n[Trigger] Return up to 1 Character with a cost of 4 or less to the owner's hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-087",
+  "name": "Officer Agents",
+  "parallel": false,
+  "oldText": "[Counter] Play 1 {Baroque Works} type card with a cost of 3 or less from your hand.\n[Trigger] Activate this card's [Counter] effect.",
+  "newText": "[Counter] Play up to 1 {Baroque Works} type Character card with a cost of 3 or less from your hand.\n[Trigger] Activate this card's [Counter] effect.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-088",
+  "name": "Desert Spada",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +2000 power during this battle. Then, look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order.\n[Trigger] Draw 2 cards and trash 1 card from your hand.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order.\n[Trigger] Draw 2 cards and trash 1 card from your hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-089",
+  "name": "Crescent Cutlass",
+  "parallel": false,
+  "oldText": "[Counter] If your Leader has the {The Seven Warlords of the Sea} type, return 1 Character with a cost of 5 or less to the owner's hand.",
+  "newText": "[Counter] If your Leader has the {The Seven Warlords of the Sea} type, return up to 1 Character with a cost of 5 or less to the owner's hand.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-090",
+  "name": "Baroque Works",
+  "parallel": false,
+  "oldText": "[Main] Look at 5 cards from the top of your deck; reveal 1 {Baroque Works} type card other than [Baroque Works] and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "newText": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 {Baroque Works} type card other than [Baroque Works] and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-093",
+  "name": "Ulti",
+  "parallel": false,
+  "oldText": "[On Play] ① (You may rest the specified number of DON!! cards in your cost area.): Add 1 card from your DON!! deck and rest it.",
+  "newText": "[On Play] ① (You may rest the specified number of DON!! cards in your cost area.): Add up to 1 DON!! card from your DON!! deck and rest it.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-093",
+  "name": "Ulti (Parallel)",
+  "parallel": true,
+  "oldText": "[On Play] ① (You may rest the specified number of DON!! cards in your cost area.): Add 1 card from your DON!! deck and rest it.",
+  "newText": "[On Play] ① (You may rest the specified number of DON!! cards in your cost area.): Add up to 1 DON!! card from your DON!! deck and rest it.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-096",
+  "name": "King",
+  "parallel": false,
+  "oldText": "[On Play] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. 1 of your opponent's Characters with a cost of 3 or less and 1 of your opponent's Characters with a cost of 2 or less.",
+  "newText": "[On Play] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 3 or less and up to 1 of your opponent's Characters with a cost of 2 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-096",
+  "name": "King (Parallel)",
+  "parallel": true,
+  "oldText": "[On Play] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. 1 of your opponent's Characters with a cost of 3 or less and 1 of your opponent's Characters with a cost of 2 or less.",
+  "newText": "[On Play] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 3 or less and up to 1 of your opponent's Characters with a cost of 2 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-097",
+  "name": "Queen",
+  "parallel": false,
+  "oldText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character gains [Rush] during this turn. Give 1 of your opponent's Characters −2000 power during this turn.\n(This card can attack on the turn in which it is played.)",
+  "newText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character gains [Rush] during this turn. Then, give up to 1 of your opponent's Characters −2000 power during this turn.\n(This card can attack on the turn in which it is played.)",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-097",
+  "name": "Queen (Parallel)",
+  "parallel": true,
+  "oldText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character gains [Rush] during this turn. Give 1 of your opponent's Characters −2000 power during this turn.\n(This card can attack on the turn in which it is played.)",
+  "newText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character gains [Rush] during this turn. Then, give up to 1 of your opponent's Characters −2000 power during this turn.\n(This card can attack on the turn in which it is played.)",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-098",
+  "name": "Kurozumi Orochi",
+  "parallel": false,
+  "oldText": "[On Play] Reveal 1 [Artificial Devil Fruit SMILE] from your deck and add it to your hand. Then, shuffle your deck.",
+  "newText": "[On Play] Reveal up to 1 [Artificial Devil Fruit SMILE] from your deck and add it to your hand. Then, shuffle your deck.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-101",
+  "name": "Sasaki",
+  "parallel": false,
+  "oldText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Add 1 card from your DON!! deck and rest it.",
+  "newText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Add up to 1 DON!! card from your DON!! deck and rest it.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-106",
+  "name": "Basil Hawkins",
+  "parallel": false,
+  "oldText": "[On Play] Add 1 card from your DON!! deck and rest it.\n[Trigger] Play this card.",
+  "newText": "[On Play] Add up to 1 DON!! card from your DON!! deck and rest it.\n[Trigger] Play this card.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-108",
+  "name": "Hitokiri Kamazo",
+  "parallel": false,
+  "oldText": "[On K.O.] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. 1 of your opponent's Characters with a cost of 5 or less.",
+  "newText": "[On K.O.] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 5 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-113",
+  "name": "Holedem",
+  "parallel": false,
+  "oldText": "[On K.O.] Add 1 card from your DON!! deck and rest it.",
+  "newText": "[On K.O.] Add up to 1 DON!! card from your DON!! deck and rest it.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-115",
+  "name": "Elephant's Marchoo",
+  "parallel": false,
+  "oldText": "[Main] K.O. one of your opponent's Characters with a cost of 2 or less, then add 1 DON!! card from your DON!! deck and set it as active.\n[Trigger] Activate this card's [Main] effect.",
+  "newText": "[Main] K.O. up to 1 of your opponent's Characters with a cost of 2 or less, then add up to 1 DON!! card from your DON!! deck and set it as active.\n[Trigger] Activate this card's [Main] effect.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-116",
+  "name": "Artificial Devil Fruit SMILE",
+  "parallel": false,
+  "oldText": "[Main] Look at 5 cards from the top of your deck; play 1 {SMILE} type Character card with a cost of 3 or less. Then, place the rest at the bottom of your deck in any order.\n[Trigger] Activate this card's [Main] effect.",
+  "newText": "[Main] Look at 5 cards from the top of your deck; play up to 1 {SMILE} type Character card with a cost of 3 or less. Then, place the rest at the bottom of your deck in any order.\n[Trigger] Activate this card's [Main] effect.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-117",
+  "name": "Sheep's Horn",
+  "parallel": false,
+  "oldText": "[Main] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Rest 1 of your opponent's Characters with a cost of 6 or less.",
+  "newText": "[Main] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Rest up to 1 of your opponent's Characters with a cost of 6 or less.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-118",
+  "name": "Ulti-Mortar",
+  "parallel": false,
+  "oldText": "[Counter] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Your Leader or 1 of your Characters gains +2000 power during this battle. Then, draw 1 card.\n[Trigger] Add 1 DON!! card from your DON!! deck and set it as active.",
+  "newText": "[Counter] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, draw 1 card.\n[Trigger] Add up to 1 DON!! card from your DON!! deck and set it as active.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-119",
+  "name": "Thunder Bagua",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +4000 power during this battle. Then, if you have 2 or less Life cards, add 1 DON!! card from your DON!! deck and rest it.\n[Trigger] Add 1 DON!! card from your DON!! deck and set it as active.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, if you have 2 or less Life cards, add up to 1 DON!! card from your DON!! deck and rest it.\n[Trigger] Add up to 1 DON!! card from your DON!! deck and set it as active.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "OP01-112",
+  "name": "Page One",
+  "parallel": false,
+  "oldText": "[On Play] [Once Per Turn] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character can also attack your opponent's active Characters during this turn.",
+  "newText": "[Activate: Main] [Once Per Turn] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character can also attack your opponent's active Characters during this turn.",
+  "note": "Errata will be corrected for products printed from 2023 onward.\nHowever, please note that it is not possible to determine the date of production from a product’s packaging.\nFurthermore, we are unable to replace cards.\nThank you for understanding.",
+  "alsoParallel": true
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST01-001",
+  "name": "Monkey.D.Luffy",
+  "parallel": false,
+  "oldText": "[Activate: Main] [Once Per Turn] Give this Leader or 1 of your Characters 1 rested DON!! card.",
+  "newText": "[Activate: Main] [Once Per Turn] Give this Leader or 1 of your Characters up to 1 rested DON!! card.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST01-005",
+  "name": "Jinbe",
+  "parallel": false,
+  "oldText": "[DON!! x1] [When Attacking] Your Leader or 1 of your Characters other than this card gains +1000 power during this turn.",
+  "newText": "[DON!! x1] [When Attacking] Up to 1 of your Leader or Character cards other than this card gains +1000 power during this turn.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST01-007",
+  "name": "Nami",
+  "parallel": false,
+  "oldText": "[Activate: Main] [Once Per Turn] Give 1 rested DON!! card to your Leader or 1 of your Characters.",
+  "newText": "[Activate: Main] [Once Per Turn] Give up to 1 rested DON!! card to your Leader or 1 of your Characters.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST01-014",
+  "name": "Guard Point",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +3000 power during this battle.\n[Trigger] Your Leader or 1 of your Characters gains +1000 power during this turn.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +3000 power during this battle.\n[Trigger] Up to 1 of your Leader or Character cards gains +1000 power during this turn.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST01-015",
+  "name": "Gum-Gum Jet Pistol",
+  "parallel": false,
+  "oldText": "[Main] K.O. 1 of your opponent's Characters with 6000 power or less.\n[Trigger] Activate this card's [Main] effect.",
+  "newText": "[Main] K.O. up to 1 of your opponent's Characters with 6000 power or less.\n[Trigger] Activate this card's [Main] effect.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST01-016",
+  "name": "Diable Jambe",
+  "parallel": false,
+  "oldText": "[Main] Select 1 of your {Straw Hat Crew} type Leader or Character cards. Your opponent cannot activate [Blocker] if that Leader or Character attacks during this turn.\n[Trigger] K.O. 1 of your opponent's [Blocker] Characters with a cost of 3 or less.",
+  "newText": "[Main] Select up to 1 of your {Straw Hat Crew} type Leader or Character cards. Your opponent cannot activate [Blocker] if that Leader or Character attacks during this turn.\n[Trigger] K.O. up to 1 of your opponent's [Blocker] Characters with a cost of 3 or less.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST01-017",
+  "name": "Thousand Sunny",
+  "parallel": false,
+  "oldText": "[Activate: Main] You may rest this Stage: 1 {Straw Hat Crew} type Leader or Character card on your field gains +1000 power during this turn.",
+  "newText": "[Activate: Main] You may rest this Stage: Up to 1 {Straw Hat Crew} type Leader or Character card on your field gains +1000 power during this turn.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST02-005",
+  "name": "Killer",
+  "parallel": false,
+  "oldText": "[On Play] K.O. 1 of your opponent's rested Characters with a cost of 3 or less.\n[Trigger] Play this card.",
+  "newText": "[On Play] K.O. up to 1 of your opponent's rested Characters with a cost of 3 or less.\n[Trigger] Play this card.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "February 17, 2023",
+  "cardNo": "ST02-007",
+  "name": "Jewelry Bonney",
+  "parallel": false,
+  "oldText": "[Activate: Main] ➀ (You may rest the specified number of DON!! cards in your cost area.) You may rest this card: Look at up to 5 cards from the top of your deck; reveal 1 {Supernovas} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "newText": "[Activate: Main] ➀ (You may rest the specified number of DON!! cards in your cost area.) You may rest this Character: Look at 5 cards from the top of your deck; reveal up to 1 {Supernovas} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST02-008",
+  "name": "Scratchmen Apoo",
+  "parallel": false,
+  "oldText": "[DON!! x1] [When Attacking] Rest 1 of your opponent's DON!! cards.",
+  "newText": "[DON!! x1] [When Attacking] Rest up to 1 of your opponent's DON!! cards.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST02-009",
+  "name": "Trafalgar Law",
+  "parallel": false,
+  "oldText": "[On Play] Set 1 of your {Supernovas} or {Heart Pirates} type rested Characters with a cost of 5 or less as active.",
+  "newText": "[On Play] Set up to 1 of your {Supernovas} or {Heart Pirates} type rested Characters with a cost of 5 or less as active.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST02-015",
+  "name": "Scalpel",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +2000 power during this battle. Then, set 1 of your DON!! cards as active.\n[Trigger] Set up to 2 of your DON!! cards as active.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, set up to 1 of your DON!! cards as active.\n[Trigger] Set up to 2 of your DON!! cards as active.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST02-016",
+  "name": "Repel",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +4000 power during this battle. Then, set 1 of your DON!! cards as active.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, set up to 1 of your DON!! cards as active.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST02-017",
+  "name": "Straw Sword",
+  "parallel": false,
+  "oldText": "[Main] Rest 1 of your opponent's Characters.\n[Trigger] Play 1 {Supernovas} type card with a cost of 2 or less from your hand.",
+  "newText": "[Main] Rest up to 1 of your opponent's Characters.\n[Trigger] Play up to 1 {Supernovas} type card with a cost of 2 or less from your hand.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST03-001",
+  "name": "Crocodile",
+  "parallel": false,
+  "oldText": "[Activate: Main] [Once Per Turn] DON!! −4 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Return 1 Character with a cost of 5 or less to the owner's hand.",
+  "newText": "[Activate: Main] [Once Per Turn] DON!! −4 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Return up to 1 Character with a cost of 5 or less to the owner's hand.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST03-003",
+  "name": "Crocodile",
+  "parallel": false,
+  "oldText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [On Block] Place 1 Character with a cost of 2 or less at the bottom of the owner's deck.",
+  "newText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [On Block] Place up to 1 Character with a cost of 2 or less at the bottom of the owner's deck.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST03-004",
+  "name": "Gecko Moria",
+  "parallel": false,
+  "oldText": "[On Play] Add 1 {The Seven Warlords of the Sea} or {Thriller Bark Pirates} type Character with a cost of 4 or less other than [Gecko Moria] from your trash to your hand.",
+  "newText": "[On Play] Add up to 1 {The Seven Warlords of the Sea} or {Thriller Bark Pirates} type Character with a cost of 4 or less other than [Gecko Moria] from your trash to your hand.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST03-007",
+  "name": "Sentomaru",
+  "parallel": false,
+  "oldText": "[DON!! x1] [Activate: Main] [Once Per Turn] ➁ (You may rest the specified number of DON!! cards in your cost area.): Play 1 [Pacifista] with a cost of 4 or less from your deck, then shuffle your deck.",
+  "newText": "[DON!! x1] [Activate: Main] [Once Per Turn] ➁ (You may rest the specified number of DON!! cards in your cost area.): Play up to 1 [Pacifista] with a cost of 4 or less from your deck, then shuffle your deck.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST03-009",
+  "name": "Donquixote Doflamingo",
+  "parallel": false,
+  "oldText": "[On Play] Return 1 Character with a cost of 7 or less to the owner's hand.",
+  "newText": "[On Play] Return up to 1 Character with a cost of 7 or less to the owner's hand.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST03-014",
+  "name": "Marshall.D.Teach",
+  "parallel": false,
+  "oldText": "[On Play] Return 1 Character with a cost of 3 or less to the owner's hand.",
+  "newText": "[On Play] Return up to 1 Character with a cost of 3 or less to the owner's hand.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST03-015",
+  "name": "Sables",
+  "parallel": false,
+  "oldText": "[Main] Return 1 Character with a cost of 7 or less to the owner's hand.\n[Trigger] Activate this card's [Main] effect.",
+  "newText": "[Main] Return up to 1 Character with a cost of 7 or less to the owner's hand.\n[Trigger] Activate this card's [Main] effect.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST03-016",
+  "name": "Thrust Pad Cannon",
+  "parallel": false,
+  "oldText": "[Counter] Return 1 Character with a cost of 3 or less to the owner's hand.\n[Trigger] Activate this card's [Counter] effect.",
+  "newText": "[Counter] Return up to 1 Character with a cost of 3 or less to the owner's hand.\n[Trigger] Activate this card's [Counter] effect.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST03-017",
+  "name": "Love-Love Mellow",
+  "parallel": false,
+  "oldText": "[Counter] Your Leader or 1 of your Characters gains +4000 power during this battle. Then, draw 1 card if you have 3 or less cards in your hand.",
+  "newText": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, draw 1 card if you have 3 or less cards in your hand.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST04-001",
+  "name": "Kaido",
+  "parallel": false,
+  "oldText": "[Activate: Main] [Once Per Turn] DON!! −7 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Trash 1 of your opponent's Life cards.",
+  "newText": "[Activate: Main] [Once Per Turn] DON!! −7 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Trash up to 1 of your opponent's cards from the top of their Life cards.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST04-002",
+  "name": "Ulti",
+  "parallel": false,
+  "oldText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Play 1 [Page One] card with a cost of 4 or less from your hand.",
+  "newText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Play up to 1 [Page One] card with a cost of 4 or less from your hand.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST04-003",
+  "name": "Kaido",
+  "parallel": false,
+  "oldText": "[On Play] DON!! −5 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. 1 of your opponent's Characters with a cost of 6 or less. This Character gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)",
+  "newText": "[On Play] DON!! −5 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 6 or less. This Character gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST04-004",
+  "name": "King",
+  "parallel": false,
+  "oldText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. 1 of your opponent's Characters with a cost of 4 or less.",
+  "newText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 4 or less.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST04-008",
+  "name": "Jack",
+  "parallel": false,
+  "oldText": "[On Play] You may trash 1 card from your hand: Add 1 card from your DON!! deck and set it as active.",
+  "newText": "[On Play] You may trash 1 card from your hand: Add up to 1 DON!! card from your DON!! deck and set it as active.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST04-010",
+  "name": "Who's.Who",
+  "parallel": false,
+  "oldText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. 1 of your opponent's Characters with a cost of 3 or less.\n[Trigger] Play this card.",
+  "newText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 3 or less.\n[Trigger] Play this card.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST04-014",
+  "name": "Lead Performer \"Disaster\"",
+  "parallel": false,
+  "oldText": "[Main] Draw 1 card, then add 1 card from your DON!! deck and set it as active.\n[Trigger] Activate this card's [Main] effect.",
+  "newText": "[Main] Draw 1 card, then add up to 1 DON!! card from your DON!! deck and set it as active.\n[Trigger] Activate this card's [Main] effect.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST04-015",
+  "name": "Brachio Bomber",
+  "parallel": false,
+  "oldText": "[Main] K.O. 1 of your opponent's Characters with a cost 6 or less, then add 1 DON!! card from your DON!! deck and set it as active.\n[Trigger] Add 1 DON!! card from your DON!! deck and set it as active.",
+  "newText": "[Main] K.O. up to 1 of your opponent's Characters with a cost of 6 or less, then add up to 1 DON!! card from your DON!! deck and set it as active.\n[Trigger] Add up to 1 DON!! card from your DON!! deck and set it as active.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST04-016",
+  "name": "Blast Breath",
+  "parallel": false,
+  "oldText": "[Counter] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Your Leader or 1 of your Characters gains +4000 power during this battle.",
+  "newText": "[Counter] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Up to 1 of your Leader or Character cards gains +4000 power during this battle.",
+  "note": "",
+  "alsoParallel": false
+ },
+ {
+  "date": "September 26, 2022",
+  "cardNo": "ST04-017",
+  "name": "Onigashima Island",
+  "parallel": false,
+  "oldText": "[Activate: Main] You may rest this Stage: If your Leader has the {Animal Kingdom Pirates} type, add 1 DON!! card from your DON!! deck and rest it.",
+  "newText": "[Activate: Main] You may rest this Stage: If your Leader has the {Animal Kingdom Pirates} type, add up to 1 DON!! card from your DON!! deck and rest it.",
+  "note": "",
+  "alsoParallel": false
+ }
+]

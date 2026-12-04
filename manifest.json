@@ -21,11 +21,11 @@
    "sha256": "83c1f293ba213ce6e883d08d3ae2d9877814ce2f9b7a92c155dbaa68bb9aea6d"
   },
   "tournament_rules.json": {
-   "bytes": 105241,
-   "sha256": "e8a1f29486aa33bd383fb424ced9dfbce79b43c9e67f8127a28c5cd73efca241"
+   "bytes": 106137,
+   "sha256": "97088534b2f84759254f86f4edbaff2b036fbb1f3ee5f8bed97b0cd3354e631f"
   }
  },
- "generated": "2026-12-03T22:22:59Z",
+ "generated": "2026-12-03T23:55:57Z",
  "schema": 1,
  "sources": {
   "faq_op15-eb04.pdf": "20260313",

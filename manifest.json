@@ -1,5 +1,9 @@
 {
  "files": {
+  "banlist.json": {
+   "bytes": 1236,
+   "sha256": "79104c41ff767ceb9511b6ee03c9d62a6237048906e6916ec14ada7302881279"
+  },
   "cards.json": {
    "bytes": 1525875,
    "sha256": "cb598e1eb96bcc555e23dd7f8b31a5c089406ee842cc8ab378f3dc7e5c41f53f"
@@ -25,7 +29,7 @@
    "sha256": "97088534b2f84759254f86f4edbaff2b036fbb1f3ee5f8bed97b0cd3354e631f"
   }
  },
- "generated": "2026-12-03T23:55:57Z",
+ "generated": "2026-12-05T22:10:32Z",
  "schema": 1,
  "sources": {
   "faq_op15-eb04.pdf": "20260313",

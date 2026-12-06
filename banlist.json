@@ -1,0 +1,84 @@
+{
+ "effective": "2026-11-27",
+ "announced": "2026-11-17",
+ "source": "https://en.onepiece-cardgame.com/news/restriction.html",
+ "banned": [
+  {
+   "cardNo": "OP06-047",
+   "name": "Charlotte Pudding"
+  },
+  {
+   "cardNo": "OP03-040",
+   "name": "Nami"
+  },
+  {
+   "cardNo": "OP06-086",
+   "name": "Gecko Moria"
+  },
+  {
+   "cardNo": "ST10-001",
+   "name": "Trafalgar Law"
+  },
+  {
+   "cardNo": "OP06-116",
+   "name": "Reject"
+  },
+  {
+   "cardNo": "OP14-020",
+   "name": "Dracule Mihawk"
+  }
+ ],
+ "restricted": [],
+ "pairs": [
+  [
+   {
+    "cardNo": "OP07-115",
+    "name": "I Re-Quasar Helllp!!"
+   },
+   {
+    "cardNo": "EB04-058",
+    "name": "Borsalino"
+   }
+  ],
+  [
+   {
+    "cardNo": "OP11-040",
+    "name": "Monkey.D.Luffy"
+   },
+   {
+    "cardNo": "OP11-067",
+    "name": "Charlotte Katakuri"
+   }
+  ],
+  [
+   {
+    "cardNo": "OP11-040",
+    "name": "Monkey.D.Luffy"
+   },
+   {
+    "cardNo": "OP08-069",
+    "name": "Charlotte Linlin"
+   }
+  ],
+  [
+   {
+    "cardNo": "EB05-001",
+    "name": "Jewelry Bonney"
+   },
+   {
+    "cardNo": "OP13-001",
+    "name": "Monkey.D.Luffy"
+   }
+  ],
+  [
+   {
+    "cardNo": "EB05-001",
+    "name": "Jewelry Bonney"
+   },
+   {
+    "cardNo": "OP01-002",
+    "name": "Trafalgar Law"
+   }
+  ]
+ ]
+}

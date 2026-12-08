@@ -9,8 +9,8 @@
    "sha256": "cb598e1eb96bcc555e23dd7f8b31a5c089406ee842cc8ab378f3dc7e5c41f53f"
   },
   "comprehensive_rules.json": {
-   "bytes": 70852,
-   "sha256": "e17ab32f097c4252dfaa8e864f96dfd1247f6c6a6ad6b437529b40b5be778dab"
+   "bytes": 70848,
+   "sha256": "872ed4afe8b933a52d259ef1d5f86c7cf2e06c9f435415e43d85562b61b7024e"
   },
   "errata.json": {
    "bytes": 81609,
@@ -29,7 +29,7 @@
    "sha256": "97088534b2f84759254f86f4edbaff2b036fbb1f3ee5f8bed97b0cd3354e631f"
   }
  },
- "generated": "2026-12-05T22:10:32Z",
+ "generated": "2026-12-08T15:35:39Z",
  "schema": 1,
  "sources": {
   "faq_op15-eb04.pdf": "20260313",

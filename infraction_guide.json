@@ -1,0 +1,265 @@
+{
+ "version": 1,
+ "note": "Written by hand from the TRM and CR wording. Review before distribution.",
+ "root": "start",
+ "nodes": [
+  {
+   "id": "start",
+   "q": "What happened?",
+   "hint": "Investigate first: listen to both players, then pick what fits best (TRM 7.1). If one mistake caused several infractions, penalize only the most severe (TRM 7.3).",
+   "answers": [
+    {
+     "label": "A game rule was played wrong",
+     "next": "game"
+    },
+    {
+     "label": "Something about the deck, deck list or sleeves",
+     "next": "deck"
+    },
+    {
+     "label": "Time, seating, instructions or outside help",
+     "next": "event"
+    },
+    {
+     "label": "Behaviour towards other people",
+     "next": "behaviour"
+    },
+    {
+     "label": "Possible cheating, bribery or dishonesty",
+     "next": "dishonest"
+    },
+    {
+     "label": "Nothing wrong: the players only needed a ruling",
+     "none": true,
+     "note": "No infraction: explain the ruling, and why no infraction occurred (TRM 7.1)."
+    }
+   ]
+  },
+  {
+   "id": "game",
+   "q": "Which describes the error?",
+   "hint": "Game Play Errors are assumed to be accidental (TRM 7.4.1). If it looks deliberate, go back and choose “Possible cheating”.",
+   "answers": [
+    {
+     "label": "Too many cards drawn, or a card put into hand, deck or Life without being revealed first",
+     "infraction": "7.4.1.4"
+    },
+    {
+     "label": "A player saw cards they should not have seen (looked at too many, Life face-up, revealed hand)",
+     "infraction": "7.4.1.3"
+    },
+    {
+     "label": "A mandatory effect was forgotten and the game went on",
+     "next": "auto"
+    },
+    {
+     "label": "A player misunderstood the game because an action was not declared clearly",
+     "infraction": "7.4.2.8"
+    },
+    {
+     "label": "Any other rule was not followed, or was misinterpreted",
+     "infraction": "7.4.1.1"
+    }
+   ]
+  },
+  {
+   "id": "auto",
+   "q": "Did the effect say “you can” (optional)?",
+   "answers": [
+    {
+     "label": "No, it was mandatory",
+     "infraction": "7.4.1.2"
+    },
+    {
+     "label": "Yes, it was optional",
+     "none": true,
+     "note": "Optional effect not used: treat it as if the player chose not to carry it out (TRM 7.4.1.2). No infraction."
+    }
+   ]
+  },
+  {
+   "id": "deck",
+   "q": "What is wrong?",
+   "answers": [
+    {
+     "label": "The deck list cannot be read or is incomplete, but the deck is legal",
+     "infraction": "7.4.2.4"
+    },
+    {
+     "label": "Wrong number of cards in the deck or deck list (main deck 50, or DON!! deck)",
+     "infraction": "7.4.2.5"
+    },
+    {
+     "label": "The deck does not match the deck list (e.g. an opponent’s card is in it)",
+     "infraction": "7.4.2.6"
+    },
+    {
+     "label": "Unofficial cards, or cards not valid for deck construction",
+     "infraction": "7.4.2.7"
+    },
+    {
+     "label": "Marked cards or sleeves can be told apart",
+     "infraction": "7.4.2.9"
+    },
+    {
+     "label": "The deck was not shuffled enough",
+     "infraction": "7.4.2.10"
+    }
+   ]
+  },
+  {
+   "id": "event",
+   "q": "What happened?",
+   "answers": [
+    {
+     "label": "A player was late or not seated at the start (or sat at the wrong table)",
+     "infraction": "7.4.2.1"
+    },
+    {
+     "label": "A player is playing too slowly",
+     "infraction": "7.4.2.3"
+    },
+    {
+     "label": "A player asked for or received advice, or used notes",
+     "infraction": "7.4.2.2"
+    },
+    {
+     "label": "A player did not follow a judge’s or staff instruction",
+     "infraction": "7.4.2.11"
+    }
+   ]
+  },
+  {
+   "id": "behaviour",
+   "q": "How serious is it?",
+   "hint": "Serious cases: investigate in private and involve the Head Judge (TRM 7.1, 7.3).",
+   "answers": [
+    {
+     "label": "Rude comments, taunts, asking for a penalty on the opponent, trashing the play area",
+     "infraction": "7.4.3.1"
+    },
+    {
+     "label": "Threats, violence, insults, discrimination or damaging equipment on purpose",
+     "infraction": "7.4.3.2"
+    },
+    {
+     "label": "Something was stolen",
+     "infraction": "7.4.3.3"
+    },
+    {
+     "label": "A player appears drunk or under the influence of drugs",
+     "infraction": "7.4.3.7"
+    },
+    {
+     "label": "A weapon or prohibited item was brought to the event",
+     "infraction": "7.4.3.6"
+    }
+   ]
+  },
+  {
+   "id": "dishonest",
+   "q": "What is suspected?",
+   "hint": "Investigate thoroughly and in private: these acts can look unintentional. Call the Head Judge.",
+   "answers": [
+    {
+     "label": "Something offered or received to concede, draw or split prizes, or bets on a match",
+     "infraction": "7.4.3.4"
+    },
+    {
+     "label": "A rule was broken knowingly, a judge was lied to, or a mistake was kept hidden for advantage",
+     "infraction": "7.4.3.5"
+    }
+   ]
+  }
+ ],
+ "crTopics": [
+  {
+   "id": "setup",
+   "label": "Game setup, mulligan, first turn",
+   "sections": [
+    "5"
+   ]
+  },
+  {
+   "id": "phases",
+   "label": "Turn phases: Refresh, Draw, DON!!, Main, End",
+   "sections": [
+    "6"
+   ]
+  },
+  {
+   "id": "battle",
+   "label": "Attacks, battles, blockers and counters",
+   "sections": [
+    "7"
+   ]
+  },
+  {
+   "id": "effects",
+   "label": "Activating and resolving effects, costs and order",
+   "sections": [
+    "8"
+   ]
+  },
+  {
+   "id": "keywords",
+   "label": "Keywords: Rush, Blocker, Double Attack, [Trigger]…",
+   "sections": [
+    "10",
+    "2-11"
+   ]
+  },
+  {
+   "id": "rules",
+   "label": "Rule processing, defeat, deck out",
+   "sections": [
+    "9",
+    "1-2"
+   ]
+  },
+  {
+   "id": "damage",
+   "label": "Damage and Life cards",
+   "sections": [
+    "4-6",
+    "3-10"
+   ]
+  },
+  {
+   "id": "play",
+   "label": "Playing cards, cost and DON!!",
+   "sections": [
+    "4-7",
+    "3-9",
+    "3-3",
+    "2-7"
+   ]
+  },
+  {
+   "id": "terms",
+   "label": "Card states and wording: rested, “up to”, “base”, “if/then”, “remove”",
+   "sections": [
+    "4-4",
+    "4-8",
+    "4-9",
+    "4-10",
+    "4-11",
+    "4-12"
+   ]
+  },
+  {
+   "id": "areas",
+   "label": "Game areas: deck, hand, trash, Leader, Character, Stage",
+   "sections": [
+    "3"
+   ]
+  },
+  {
+   "id": "other",
+   "label": "Revealing and viewing cards, infinite loops",
+   "sections": [
+    "11"
+   ]
+  }
+ ]
+}

@@ -17,8 +17,20 @@
    "sha256": "ed8ec7b06499033aac82e06987e05bd88307fa04d770415d79905723fdd0c67d"
   },
   "faq.json": {
-   "bytes": 380595,
-   "sha256": "bf506a557d7aa187745e6357886505873a384e3e3749899f6c2b79ff3d9f61a5"
+   "bytes": 385726,
+   "sha256": "bc8855e6cc5c0659e84d82784225151e4e5c4863d857fce87b57feb3ffce0752"
+  },
+  "infraction_guide.json": {
+   "bytes": 6275,
+   "sha256": "68a5434354debad9c376a325552fe88d612c399c1bfa27608f47a57da20b0206"
+  },
+  "qa_rules.json": {
+   "bytes": 15847,
+   "sha256": "f25dea6d72e17045e4aa249ef99614380c3b43f0d5a980976f4b366bae3cec35"
+  },
+  "quiz_cards.json": {
+   "bytes": 144431,
+   "sha256": "b6eb2f823288250606628a867771ca1c4e898d9ff9fab76c74951bc0f5c258d0"
   },
   "sets.json": {
    "bytes": 4838,
@@ -29,7 +41,7 @@
    "sha256": "97088534b2f84759254f86f4edbaff2b036fbb1f3ee5f8bed97b0cd3354e631f"
   }
  },
- "generated": "2026-12-08T15:35:39Z",
+ "generated": "2026-12-11T21:05:17Z",
  "schema": 1,
  "sources": {
   "faq_op15-eb04.pdf": "20260313",
@@ -81,6 +93,8 @@
   "qa_st-34.pdf": "20260821",
   "qa_st-35.pdf": "20260717",
   "qa_st-36.pdf": "20260717",
+  "qa_st-37.pdf": "20261211",
+  "qa_st-38.pdf": "20261211",
   "rule_comprehensive.pdf": "20260828",
   "tournament_rules_manual.pdf": "20260116"
  }

@@ -2803,5 +2803,1170 @@
    "10-1-6-1",
    "7-1-1-2"
   ]
+ },
+ {
+  "id": "ix-0149",
+  "topic": "counter",
+  "kind": "multiple",
+  "question": "During your opponent's turn their Character attacks your Leader. In the Counter Step you activate EB05-049 Special Hollow (\"[Counter] You may K.O. 1 of your {Thriller Bark Pirates} type Characters: Up to 1 of your Leader or Characters gains +4000 power during this battle.\") and, as its cost, K.O. your OP15-079 Absalom ({Thriller Bark Pirates}; \"[On K.O.] Add up to 1 {Thriller Bark Pirates} type card from your trash to your hand.\"). Can Absalom's [On K.O.] add Special Hollow ({Thriller Bark Pirates}) back to your hand?",
+  "choices": [
+   "Yes: Special Hollow is already in your trash, and Absalom's [On K.O.] is resolved after Special Hollow's effect.",
+   "No: Special Hollow is still being resolved and is in no area, like a [Trigger] card.",
+   "No: Absalom was K.O.'d to pay a cost, so its [On K.O.] does not activate.",
+   "Yes, but only once the battle is over."
+  ],
+  "answer": 0,
+  "explanation": "An Event is trashed before its effect is activated and resolved (CR 2-7-3). The cost is part of the effect (CR 8-1-1), so Absalom is K.O.'d by an effect (CR 10-2-1-1) and its [On K.O.] activates (CR 10-2-17-1). Since its timing was fulfilled by activating an effect, it is activated after Special Hollow's effect has resolved (CR 8-6-3), still in the Counter Step. Special Hollow is then in the trash and can be chosen (official FAQ: Absalom can also add itself).",
+  "cards": [
+   "EB05-049",
+   "OP15-079"
+  ],
+  "rules": [
+   "2-7-3",
+   "8-1-1",
+   "10-2-1-1",
+   "10-2-17-1",
+   "8-6-3"
+  ]
+ },
+ {
+  "id": "ix-0150",
+  "topic": "counter",
+  "kind": "multiple",
+  "question": "During your opponent's turn their first attack targets your rested Character X, and you activate EB02-030 (\"[Counter] If any of your Characters would be K.O.'d in battle during this turn, you may trash 1 card from your hand instead.\"). Later in the same turn another of their Characters attacks your rested Character Y, which was already on your field when you used the Event, and wins; after that, an opponent's Event K.O.s your Character Z. You still have cards in hand. Which is true?",
+  "choices": [
+   "The Event only protects X, the Character being attacked when you activated it.",
+   "You may save both Y and Z, trashing 1 card for each.",
+   "You may trash 1 card from your hand to save Y, but not to save Z.",
+   "Y cannot be saved: the Event's effect ended with the battle in which you used it."
+  ],
+  "answer": 2,
+  "explanation": "The Event creates a replacement effect (\"instead\", CR 8-1-3-4) that lasts during this turn (CR 8-1-4-2), not only during that battle, and it applies to any of your Characters. Y loses a battle, so it would be K.O.'d as the result of a battle (CR 7-1-4-1-2, 10-2-1-1): you may trash 1 card instead. Z would be K.O.'d by an effect, not in battle, so the Event does not apply. (Official FAQ: it does not cover Characters played after the Event was activated.)",
+  "cards": [
+   "EB02-030"
+  ],
+  "rules": [
+   "8-1-3-4",
+   "8-1-4-2",
+   "7-1-4-1-2",
+   "10-2-1-1"
+  ]
+ },
+ {
+  "id": "ix-0151",
+  "topic": "event",
+  "kind": "multiple",
+  "question": "Your OP15-024 Usopp (cost 4; \"[Opponent's Turn] This Character cannot be rested by your opponent's Leader and Character effects and gains [Blocker].\") is active. During their turn your opponent activates OP13-038 Gum-Gum Elephant Gun (\"[Main] Rest up to 1 of your opponent's Characters with a cost of 5 or less. Then, set up to 2 of your DON!! cards as active at the end of this turn.\") and chooses Usopp. What happens?",
+  "choices": [
+   "Usopp stays active: during your opponent's turn it cannot be rested at all.",
+   "Usopp is rested: its protection only covers Leader and Character effects, and this is an Event's effect.",
+   "Usopp stays active, and the rest of the Event's effect is not resolved either.",
+   "Usopp is rested, but it can still activate [Blocker] during this turn."
+  ],
+  "answer": 1,
+  "explanation": "\"Leader\" and \"Character\" mean cards of those categories, and an Event is a different category (CR 2-2-3-1, 2-2-4-1, 2-2-5-1), so Usopp's text does not stop Elephant Gun. [Blocker] is activated by resting the card (CR 10-1-4-1), so a rested Usopp cannot block; it stays rested until your next Refresh Phase (CR 6-2-4).",
+  "cards": [
+   "OP15-024",
+   "OP13-038"
+  ],
+  "rules": [
+   "2-2-3-1",
+   "2-2-4-1",
+   "2-2-5-1",
+   "10-1-4-1",
+   "6-2-4"
+  ]
+ },
+ {
+  "id": "ix-0152",
+  "topic": "effects",
+  "kind": "multiple",
+  "question": "Your active OP14-056 Wadatsumi (\"This Character cannot attack.\" / \"When a card is trashed from your hand by an effect, this Character's effect is negated during this turn.\") has been on your field since your previous turn. In your Main Phase you play OP14-048 Shiryu (\"[On Play] Return up to 1 of your opponent's Characters to the owner's hand. Then, trash all cards from your hand.\") and 2 cards are left in your hand. Can Wadatsumi attack this turn?",
+  "choices": [
+   "Yes: the 2 cards trashed by Shiryu's effect negate Wadatsumi's effect, including \"cannot attack\", for the rest of the turn.",
+   "No: Wadatsumi's own text cannot negate \"This Character cannot attack.\"",
+   "Only if Shiryu actually returned one of your opponent's Characters.",
+   "No: only cards trashed by your opponent's effects negate Wadatsumi."
+  ],
+  "answer": 0,
+  "explanation": "Shiryu's [On Play] must trash all cards from your hand even if nothing was returned (official FAQ). Cards trashed from your hand by an effect fulfil Wadatsumi's auto effect (CR 8-1-3-1), whose text does not care whose effect it is, so its effect, \"cannot attack\" included, is negated during this turn (CR 8-1-4-2). Wadatsumi was not played this turn (CR 3-7-4) and is active, so it can declare an attack (CR 7-1-1-1). With an empty hand nothing would be trashed and it still could not attack.",
+  "cards": [
+   "OP14-056",
+   "OP14-048"
+  ],
+  "rules": [
+   "8-1-3-1",
+   "8-1-4-2",
+   "3-7-4",
+   "7-1-1-1"
+  ]
+ },
+ {
+  "id": "ix-0153",
+  "topic": "battle",
+  "kind": "multiple",
+  "question": "Your OP11-084 Kuzan ({Navy}; \"[When Attacking] Up to 1 of your {Navy} type Leader or Character cards can also attack active Characters during this turn.\"), played on an earlier turn, attacks your opponent's Leader. All your opponent's Characters are active. Your {Navy} Leader is active and has not attacked yet. When Kuzan's effect resolves, which is true?",
+  "choices": [
+   "If you choose Kuzan, you may change the target of this attack to an active Character.",
+   "The effect must choose a card other than Kuzan, and that card must attack an active Character this turn.",
+   "The effect lets all your {Navy} cards attack active Characters this turn.",
+   "Kuzan cannot switch this attack to an active Character, but if you choose your Leader, it can attack an active Character later this turn."
+  ],
+  "answer": 3,
+  "explanation": "The target is chosen when the attack is declared, from the opponent's Leader or rested Characters (CR 7-1-1-1, 7-1-1-2). [When Attacking] effects only activate after that (CR 7-1-1-3, 10-2-5-1), and Kuzan's text does not change the target. The permission lasts during this turn (CR 8-1-4-2), so your active Leader can later attack an active Character. It is up to 1 card, and attacking is never mandatory.",
+  "cards": [
+   "OP11-084"
+  ],
+  "rules": [
+   "7-1-1-1",
+   "7-1-1-2",
+   "7-1-1-3",
+   "10-2-5-1",
+   "8-1-4-2"
+  ]
+ },
+ {
+  "id": "ix-0154",
+  "topic": "counter",
+  "kind": "multiple",
+  "question": "During your opponent's turn their OP09-047 Kouzuki Oden (10000 power, [Double Attack]) attacks your Leader (5000 power), which has 3 Life cards. In the Counter Step you activate OP09-097 Black Vortex (\"[Counter] Negate the effect of up to 1 of your opponent's Leader or Character cards and give that card −4000 power during this turn.\") on Oden and use no other Counters. What happens?",
+  "choices": [
+   "Oden (6000 power) wins and deals 1 damage: its printed [Double Attack] is negated.",
+   "Oden (6000 power) wins and deals 2 damage: keywords such as [Double Attack] cannot be negated.",
+   "Oden loses the battle: a card whose effect is negated cannot win a battle.",
+   "Oden (6000 power) wins and deals 2 damage, because [Double Attack] was applied when the attack was declared."
+  ],
+  "answer": 0,
+  "explanation": "[Double Attack] is a keyword effect in Oden's text (CR 4-1-2, 10-1-2-1), so Black Vortex negates it during this turn (the official General Rules Q&A says [Double Attack] can be \"disabled … for any other reason\", and official FAQs rule the same for a printed [Blocker], e.g. ST01-016; effects gained from other cards would not be negated). It only acts when damage is dealt (CR 10-1-2-1). 10000 − 4000 = 6000 is still at least 5000, so Oden wins (CR 7-1-4-1) and deals 1 damage (CR 7-1-4-1-1).",
+  "cards": [
+   "OP09-047",
+   "OP09-097"
+  ],
+  "rules": [
+   "4-1-2",
+   "10-1-2-1",
+   "7-1-4-1",
+   "7-1-4-1-1"
+  ]
+ },
+ {
+  "id": "ix-0155",
+  "topic": "trigger",
+  "kind": "multiple",
+  "question": "During your opponent's turn all DON!! cards in your cost area are rested, your DON!! deck still has cards, and you hold OP11-080 Gear Two (cost 1; \"[Counter] Up to 1 of your Leader gains +3000 power during this battle.\"). Their first attack hits your Leader; the damage reveals OP11-081 Cognac Mama-Mash (\"[Trigger] Add up to 1 DON!! card from your DON!! deck and set it as active.\") and you activate its [Trigger]. Which is true?",
+  "choices": [
+   "You can still use Gear Two in this battle, because the damage is still being processed.",
+   "Gear Two cannot help against this attack, but you can use it in the Counter Step of a later attack this turn by resting the new DON!! card.",
+   "The new DON!! card enters rested, because it was added during your opponent's turn.",
+   "A DON!! card added during your opponent's turn cannot be used until your next turn."
+  ],
+  "answer": 1,
+  "explanation": "The [Trigger] is activated in the Damage Step (CR 7-1-4-1-1-2, 10-1-5-1), after the Counter Step of that battle (CR 7-1-3), so this battle cannot be changed. The DON!! card is set as active, as the text says. A [Counter] Event is activated in a later Counter Step by resting active DON!! cards in your cost area equal to its cost (CR 2-7-3, 7-1-3-1-2).",
+  "cards": [
+   "OP11-080",
+   "OP11-081"
+  ],
+  "rules": [
+   "7-1-4-1-1-2",
+   "10-1-5-1",
+   "7-1-3",
+   "2-7-3",
+   "7-1-3-1-2"
+  ]
+ },
+ {
+  "id": "ix-0156",
+  "topic": "cost",
+  "kind": "multiple",
+  "question": "Your Leader is OP11-021 Jinbe ({Fish-Man}) and you have 3 Life cards. In your Main Phase your opponent's field has an active Leader with 2 DON!! cards given, 2 rested Characters and 3 rested DON!! cards in their cost area. In your hand is OP11-023 Arlong (cost 7; \"If your Leader has the {Fish-Man} type, you have 3 or less Life cards and your opponent has 5 or more rested cards, give this card in your hand −3 cost.\"). What does Arlong cost?",
+  "choices": [
+   "4: the 2 rested Characters and the 3 rested DON!! cards are 5 rested cards.",
+   "7: only rested Characters count as rested cards.",
+   "4, and it would still cost 4 with only 1 rested DON!! card, because the 2 given DON!! cards also count as rested.",
+   "7: DON!! cards are never counted as cards on the field."
+  ],
+  "answer": 0,
+  "explanation": "DON!! cards are a card category (CR 2-2-2), and DON!! cards in the cost area are either active or rested (CR 4-4-1), so rested DON!! cards are rested cards (official FAQs count them, e.g. OP06-038). DON!! cards given to a Leader or Character are neither active nor rested (CR 4-4-2). 2 + 3 = 5, so Arlong costs 7 − 3 = 4.",
+  "cards": [
+   "OP11-021",
+   "OP11-023"
+  ],
+  "rules": [
+   "2-2-2",
+   "4-4-1",
+   "4-4-2"
+  ]
+ },
+ {
+  "id": "ix-0157",
+  "topic": "event",
+  "kind": "multiple",
+  "question": "Your Leader is OP09-081 Marshall.D.Teach ({Blackbeard Pirates}). You activate OP09-098 Black Hole (\"[Main] If your Leader has the {Blackbeard Pirates} type, negate the effect of up to 1 of your opponent's Characters during this turn. Then, if that Character has a cost of 4 or less, K.O. it.\") and choose your opponent's OP09-086 Jesus Burgess (cost 4; \"This Character cannot be K.O.'d by your opponent's effects.\" ...). What happens?",
+  "choices": [
+   "Burgess is not K.O.'d: it cannot be K.O.'d by your effects.",
+   "Burgess loses its effects, but it stays on the field because one effect cannot both negate and K.O.",
+   "Burgess is K.O.'d: its protection is negated before the K.O. is carried out.",
+   "You cannot choose Burgess, because it cannot be K.O.'d."
+  ],
+  "answer": 2,
+  "explanation": "Card effects are carried out in the order written (CR 1-3-7). First Burgess's effect is negated, so its \"cannot be K.O.'d\" is invalid during this turn and does not occur (CR 8-2-1-1). Then its cost is 4, so the K.O. places it in the trash (CR 10-2-1-2). Teach's \"Your [On Play] effects are negated\" does not affect an Event.",
+  "cards": [
+   "OP09-081",
+   "OP09-098",
+   "OP09-086"
+  ],
+  "rules": [
+   "1-3-7",
+   "8-2-1-1",
+   "10-2-1-2"
+  ]
+ },
+ {
+  "id": "ix-0158",
+  "topic": "effects",
+  "kind": "multiple",
+  "question": "During your opponent's turn their OP09-003 Shachi & Penguin (\"[When Attacking] Give up to 1 of your opponent's Characters −2000 power during this turn.\") attacks your Leader, and its [When Attacking] gives your Character X (5000 power) −2000. The attack deals damage and reveals OP10-098 Liberation (\"[Trigger] Negate the effect of up to 1 of each of your opponent's Leader and Character cards during this turn.\"); you activate it and negate Shachi & Penguin. What is X's power for the rest of the turn?",
+  "choices": [
+   "3000: an effect that has already been activated and resolved is not invalidated by a later negation.",
+   "5000: negating Shachi & Penguin removes the −2000 it gave.",
+   "5000: the −2000 only lasted during the battle.",
+   "3000 until the end of the battle, then 5000."
+  ],
+  "answer": 0,
+  "explanation": "The [Trigger] is activated during the damage (CR 10-1-5-1), after the [When Attacking] effect has already resolved. Auto effects that have already been activated and resolved are not invalidated by other effects (CR 8-2-3). The −2000 is a continuous effect that lasts during this turn (CR 8-1-4-2). Negating Shachi & Penguin only stops its effects from applying from now on.",
+  "cards": [
+   "OP09-003",
+   "OP10-098"
+  ],
+  "rules": [
+   "8-2-3",
+   "8-1-4-2",
+   "10-1-5-1"
+  ]
+ },
+ {
+  "id": "ix-0159",
+  "topic": "effects",
+  "kind": "multiple",
+  "question": "At the end of your turn you have a rested OP09-031 Donquixote Doflamingo (cost 5; \"[End of Your Turn] If you have 2 or more rested Characters, set this Character as active.\"), a rested {ODYSSEY} Character Y with a cost of 4, and an active OP09-029 Tony Tony.Chopper (\"[End of Your Turn] Set up to 1 of your {ODYSSEY} type Characters with a cost of 4 or less as active.\"). You have no other Characters. Can you end your turn with both Doflamingo and Y active?",
+  "choices": [
+   "Yes, if you resolve Doflamingo's effect first and then use Chopper's on Y.",
+   "Yes, in either order.",
+   "No: effects without an \"if\" condition, like Chopper's, must be resolved first.",
+   "No: Doflamingo does not count itself, so it never has 2 rested Characters."
+  ],
+  "answer": 0,
+  "explanation": "When there are several [End of Your Turn] effects, the turn player activates and resolves them in any order (CR 6-6-1-1-3), each only once (CR 6-6-1-1-1). The \"if\" is checked when the effect is resolved (CR 8-3-3). Doflamingo first: Doflamingo and Y are 2 rested Characters, so it becomes active; then Chopper sets Y as active. In the other order Y is already active and Doflamingo is the only rested Character. Chopper cannot choose Doflamingo (cost 5).",
+  "cards": [
+   "OP09-031",
+   "OP09-029"
+  ],
+  "rules": [
+   "6-6-1-1-3",
+   "6-6-1-1-1",
+   "8-3-3"
+  ]
+ },
+ {
+  "id": "ix-0160",
+  "topic": "keywords",
+  "kind": "truefalse",
+  "question": "You have 1 OP04-005 Kung Fu Jugon (\"If you have a [Kung Fu Jugon] other than this Character, this Character gains [Blocker].\") on your field and a second Kung Fu Jugon in your hand. Your opponent attacks your Leader. Can you block with the Jugon on your field?",
+  "answer": 1,
+  "explanation": "No. Phrases such as \"If you have\" refer to the field unless otherwise specified (CR 3-1-2-1), so the Jugon in your hand does not count and the one on the field has no [Blocker] (CR 10-1-4-1). If you play the second Jugon in your turn, both gain [Blocker]; being played that turn only stops a card from attacking (CR 3-7-4), not from blocking during your opponent's turn.",
+  "cards": [
+   "OP04-005"
+  ],
+  "rules": [
+   "3-1-2-1",
+   "10-1-4-1",
+   "3-7-4"
+  ]
+ },
+ {
+  "id": "ix-0161",
+  "topic": "counter",
+  "kind": "multiple",
+  "question": "Your Leader is OP06-021 Perona. In your last turn, with OP10-036 Perona ({ODYSSEY}/{Thriller Bark Pirates}) already on your field, the [On Play] of your OP09-033 Nico Robin resolved with its condition met (\"If you have 2 or more rested Characters, none of your {ODYSSEY} or {Straw Hat Crew} type Characters can be K.O.'d by effects until the end of your opponent's next turn.\"). Now, during your opponent's turn, your only {Thriller Bark Pirates} Character is still that Perona. Can you use EB05-049 Special Hollow (\"[Counter] You may K.O. 1 of your {Thriller Bark Pirates} type Characters: Up to 1 of your Leader or Characters gains +4000 power during this battle.\") to give your Leader +4000?",
+  "choices": [
+   "Yes: Robin only protects against your opponent's effects.",
+   "Yes: a cost is not an effect, so Robin's protection does not apply to it.",
+   "Yes, and Perona stays on the field because it cannot be K.O.'d.",
+   "No: Perona cannot be K.O.'d by effects, not even yours, so the activation cost cannot be paid."
+  ],
+  "answer": 3,
+  "explanation": "Robin's text says \"by effects\", not \"by your opponent's effects\", and an effect includes its cost (CR 8-1-1). Perona cannot be K.O.'d (CR 10-2-1-1), and \"cannot be K.O.'d\" applies to K.O.s by effects (CR 10-2-1-3), so part of the activation cost cannot be paid, which means it cannot be paid at all (CR 8-3-1-3) and the effect after the colon is not activated (CR 8-3-1-4). (Official FAQ OP04-079: a Character that cannot be K.O.'d by effects is not K.O.'d by its owner's effect either.)",
+  "cards": [
+   "OP06-021",
+   "OP09-033",
+   "OP10-036",
+   "EB05-049"
+  ],
+  "rules": [
+   "8-1-1",
+   "10-2-1-1",
+   "10-2-1-3",
+   "8-3-1-3",
+   "8-3-1-4"
+  ]
+ },
+ {
+  "id": "ix-0162",
+  "topic": "effects",
+  "kind": "multiple",
+  "question": "In your turn your OP11-028 Lord of the Coast's [On Play] (\"Up to 1 of your opponent's rested Characters will not become active in your opponent's next Refresh Phase.\") chooses your opponent's rested OP09-027 Sabo (cost 5, {ODYSSEY}). In their Main Phase your opponent, who has Sabo and another rested Character, plays OP10-029 Dracule Mihawk (\"[On Play] If you have 2 or more rested Characters, set up to 1 of your rested {ODYSSEY} type Characters with a cost of 5 or less as active.\") and chooses Sabo. Which is true?",
+  "choices": [
+   "Sabo becomes active and can attack this turn.",
+   "Sabo stays rested: it cannot become active until the end of your opponent's turn.",
+   "Sabo becomes active, but it cannot attack because it stayed rested in the Refresh Phase.",
+   "Mihawk's effect cannot choose Sabo."
+  ],
+  "answer": 0,
+  "explanation": "Lord of the Coast only stops Sabo from becoming active in the Refresh Phase (CR 6-2-4); it does not stop other effects from setting it as active later. Sabo was not played this turn (CR 3-7-4), so once active it can declare an attack by resting (CR 7-1-1-1).",
+  "cards": [
+   "OP11-028",
+   "OP09-027",
+   "OP10-029"
+  ],
+  "rules": [
+   "6-2-4",
+   "3-7-4",
+   "7-1-1-1"
+  ]
+ },
+ {
+  "id": "ix-0163",
+  "topic": "deck",
+  "kind": "multiple",
+  "question": "You play OP09-053 Mohji (\"[On Play] Look at 5 cards from the top of your deck; reveal up to 1 [Richie] and add it to your hand. Then, place the rest at the bottom of your deck in any order and play up to 1 [Richie] from your hand.\"). None of the 5 cards is a [Richie], but you already had OP09-054 Richie in your hand. Which is true?",
+  "choices": [
+   "You may only play a Richie found with this effect, so you play nothing.",
+   "You place the 5 cards at the bottom in any order, and you may still play the Richie from your hand.",
+   "Since you revealed no Richie, the rest of the effect is not carried out and the 5 cards stay on top.",
+   "You must shuffle your deck, because no card was found."
+  ],
+  "answer": 1,
+  "explanation": "Looked-at cards stay in the deck while you look at them (CR 11-3-2). \"Up to 1\" lets you choose 0 (CR 8-4-4-1), and the rest of the text is still carried out in order (CR 1-3-7). \"Play up to 1 [Richie] from your hand\" has no condition and does not refer to the card you found (unlike EB02-013 Carrot, whose \"If\" condition must be met, official FAQ). The deck is never shuffled unless an effect says so (CR 3-2-2).",
+  "cards": [
+   "OP09-053",
+   "OP09-054"
+  ],
+  "rules": [
+   "11-3-2",
+   "8-4-4-1",
+   "1-3-7",
+   "3-2-2"
+  ]
+ },
+ {
+  "id": "ix-0164",
+  "topic": "ko",
+  "kind": "multiple",
+  "question": "Your Leader is EB03-001 Nefeltari Vivi (\"[Once Per Turn] If your Character with a base cost of 4 or more would be K.O.'d, you may trash 1 card from your hand instead.\"), not used yet this turn, and you have OP16-014 Marco (base cost 6; \"If one of your Characters would be removed from the field by your opponent's effect, you may K.O. this Character instead.\") and Character X. During their turn your opponent's effect would return X to your hand, and you apply Marco's effect. You have cards in hand. Which is true?",
+  "choices": [
+   "You may apply Vivi's effect to Marco's K.O. and trash 1 card: X and Marco both stay on the field.",
+   "Vivi cannot be applied: a replacement effect cannot be replaced by another one.",
+   "Vivi can only replace K.O.s that happen in battle.",
+   "You may apply Vivi, but X still returns to your hand."
+  ],
+  "answer": 0,
+  "explanation": "Marco's replacement effect replaces X's removal with Marco's K.O. (CR 8-1-3-4), so X does not leave. If applying a replacement effect fulfils the conditions of another replacement effect, that one can be applied too (CR 8-1-3-4-6): Vivi has no restriction on whose effect K.O.s the Character, so you trash 1 card instead. Marco is not K.O.'d, so its [On K.O.] does not activate. The same replacement can never be applied again to the same process (CR 8-1-3-4-3).",
+  "cards": [
+   "EB03-001",
+   "OP16-014"
+  ],
+  "rules": [
+   "8-1-3-4",
+   "8-1-3-4-6",
+   "8-1-3-4-3"
+  ]
+ },
+ {
+  "id": "ix-0166",
+  "topic": "counter",
+  "kind": "multiple",
+  "question": "During your opponent's turn their 7000-power Character attacks your Leader (5000 power). In the Counter Step you activate EB05-030 Take Care, Everybody. ♡ (\"[Counter] Draw 1 card, and up to 1 of your Leader or Characters gains +1000 power during this turn.\") on your Leader and draw a Character card with a +2000 Counter. What can you do?",
+  "choices": [
+   "Nothing more: the Counter Step ends once a [Counter] Event has resolved.",
+   "Trash the drawn card for its +2000 Counter in the same Counter Step: your Leader reaches 8000 and the attack fails.",
+   "You can use the drawn card's Counter only in a later battle.",
+   "Use the drawn card's Counter, but the Event's +1000 is already gone, so your Leader has 7000 and still loses."
+  ],
+  "answer": 1,
+  "explanation": "In the Counter Step you may perform the actions in any order and as many times as you wish (CR 7-1-3-1): activating Events (CR 7-1-3-1-2) and trashing Character cards with a Counter from your hand (CR 7-1-3-1-1). 5000 + 1000 + 2000 = 8000 is more than 7000, so the attacker loses (CR 7-1-4-2). The +1000 lasts during this turn (CR 8-1-4-2).",
+  "cards": [
+   "EB05-030"
+  ],
+  "rules": [
+   "7-1-3-1",
+   "7-1-3-1-1",
+   "7-1-3-1-2",
+   "7-1-4-2",
+   "8-1-4-2"
+  ]
+ },
+ {
+  "id": "ix-0167",
+  "topic": "ko",
+  "kind": "multiple",
+  "question": "During your opponent's turn their effect would K.O. your OP14-016 X.Drake ({Supernovas}; \"[Opponent's Turn] [Once Per Turn] If your {Supernovas} type Character would be removed from the field by your opponent's effect, you may give your Leader −2000 power during this turn instead.\"). Your Leader has 5000 power and you apply Drake's effect. Later in the same turn their 3000-power Character attacks your Leader and you use no Counters. What happens?",
+  "choices": [
+   "Drake cannot replace its own removal, so it is K.O.'d.",
+   "Drake stays, and the −2000 ended with the effect that tried to K.O. it, so the attack fails.",
+   "Drake stays, and the attack fails because 3000 is not more than 3000.",
+   "Drake stays on the field, your Leader has 3000 power, and the attack deals 1 damage."
+  ],
+  "answer": 3,
+  "explanation": "A K.O. moves the Character to another area, so it is a removal (CR 4-11-2), and Drake is itself a {Supernovas} Character, which the text covers. The replacement effect (CR 8-1-3-4) gives your Leader −2000 that lasts during this turn (CR 8-1-4-2). The attacking card wins when its power is greater than or equal (CR 7-1-4-1), so 3000 against 3000 deals 1 damage.",
+  "cards": [
+   "OP14-016"
+  ],
+  "rules": [
+   "4-11-2",
+   "8-1-3-4",
+   "8-1-4-2",
+   "7-1-4-1"
+  ]
+ },
+ {
+  "id": "ix-0170",
+  "topic": "power",
+  "kind": "multiple",
+  "question": "During your opponent's turn your Leader is EB04-001 Jewelry Bonney (5000 power; \"[Opponent's Turn] If you have 1 or less Life cards, this Leader gains +2000 power.\") and you have 2 Life cards. Their 9000-power Character attacks Bonney. In the Counter Step you have 2 active DON!! cards and activate OP06-017 Meteor-Strike of Love (cost 2; \"[Main]/[Counter] You may add 1 card from the top of your Life cards to your hand: Up to 1 of your Leader or Character cards gains +3000 power during this turn.\"), paying its cost and choosing Bonney. You use nothing else. What happens in the Damage Step?",
+  "choices": [
+   "Bonney has 10000 power and the attack fails: paying the cost left you with 1 Life card, so her +2000 applies at once.",
+   "Bonney has 8000 power and the attack deals 1 damage: her own effect only checks your Life when the attack is declared.",
+   "Bonney has 8000 power and the attack deals 1 damage: a Life card moved by a cost does not count for her effect until the end of the battle.",
+   "Bonney has 10000 power, but the Life card added by the cost lets you activate its [Trigger] as well."
+  ],
+  "answer": 0,
+  "explanation": "The text before the colon is an activation cost and is paid when the Event is activated (CR 8-3-1): your top Life card goes to your hand and you have 1 Life card. Bonney's effect is a permanent effect with a condition, valid whenever the condition is met (CR 8-1-3-3, 8-1-3-3-2), and [Opponent's Turn] is satisfied (CR 10-2-12-1). The powers are compared only in the Damage Step (CR 7-1-4-1): 5000 + 3000 + 2000 = 10000, higher than 9000. A Life card moved by an effect or cost is not damage, so its [Trigger] cannot be activated (CR 10-1-5-1).",
+  "cards": [
+   "EB04-001",
+   "OP06-017"
+  ],
+  "rules": [
+   "8-3-1",
+   "8-1-3-3",
+   "8-1-3-3-2",
+   "10-2-12-1",
+   "7-1-4-1",
+   "10-1-5-1"
+  ]
+ },
+ {
+  "id": "ix-0171",
+  "topic": "life",
+  "kind": "multiple",
+  "question": "Your Leader is EB01-040 Kyros (\"[Activate: Main] [Once Per Turn] You may turn 1 card from the top of your Life cards face-up: K.O. up to 1 of your opponent's Characters with a cost of 0.\"). At the start of your Main Phase you have 3 Life cards: the top one is face-up (from Kyros's effect on an earlier turn) and the other 2 are face-down. You play OP18-114 Wanze (\"[On Play] Look at all of your Life cards and place them back in your Life area in any order.\"). Can you then activate Kyros's effect this turn?",
+  "choices": [
+   "No: Wanze cannot move a face-up Life card, so the top card is still face-up.",
+   "Yes, because Wanze turns all of your Life cards face-down when you place them back.",
+   "Yes: you may put the face-up card at the bottom, where it stays face-up; the new top card is face-down, so Kyros's cost can be paid.",
+   "No: once a Life card has been turned face-up, Kyros's cost cannot be paid again until that card leaves the Life area."
+  ],
+  "answer": 2,
+  "explanation": "Normally the order of Life cards cannot be changed (CR 3-10-2), but Wanze says otherwise. An effect that looks at Life cards works whether they are face-up or face-down, and afterwards each card is placed back as it was, face-up or face-down (CR 3-10-3; the official FAQ of ST13-017 rules the same for \"place them back in any order\"). With a face-down card on top, the activation cost \"turn 1 card from the top of your Life cards face-up\" can be paid (CR 8-3-1); with a face-up card on top it could not (CR 8-3-1-3), as the official FAQ of Kyros says.",
+  "cards": [
+   "EB01-040",
+   "OP18-114"
+  ],
+  "rules": [
+   "3-10-2",
+   "3-10-3",
+   "8-3-1",
+   "8-3-1-3"
+  ]
+ },
+ {
+  "id": "ix-0172",
+  "topic": "trigger",
+  "kind": "multiple",
+  "question": "During your turn you play OP09-014 Limejuice (\"[On Play] Your opponent cannot activate up to 1 [Blocker] Character that has 4000 power or less during this turn.\") and choose your opponent's only Character, X (3000 power, [Blocker]). Your opponent's Leader is ST29-001 Monkey.D.Luffy. Your Character then attacks their Leader and wins; the Life card is ST29-009 Nico Robin (2000 power, [Blocker]; \"[Trigger] If your Leader is [Monkey.D.Luffy], play this card.\") and they activate the [Trigger]. Then your Leader attacks their Leader. Which of their Characters can activate [Blocker]?",
+  "choices": [
+   "Neither: Limejuice's effect covers every [Blocker] Character with 4000 power or less during this turn.",
+   "Only X: Nico Robin was played during this turn, so it cannot activate [Blocker].",
+   "Both: Limejuice's effect ended when its attack ended.",
+   "Only Nico Robin: Limejuice's effect applies only to X, the Character chosen when it resolved."
+  ],
+  "answer": 3,
+  "explanation": "\"Up to 1\" is chosen when the effect is processed (CR 4-8-1): Limejuice's effect affects only X, for the rest of the turn (CR 8-1-4-2; its official FAQ says X stays unable to block even if its power changes later). Nico Robin was not on the field then and was never chosen. The [Trigger] plays it active (CR 10-1-5-1, 3-7-5); the rule that played cards cannot attack (CR 3-7-4) does not stop [Blocker], which only needs the card to be rested (CR 10-1-4-1).",
+  "cards": [
+   "OP09-014",
+   "ST29-001",
+   "ST29-009"
+  ],
+  "rules": [
+   "4-8-1",
+   "8-1-4-2",
+   "10-1-5-1",
+   "3-7-5",
+   "3-7-4",
+   "10-1-4-1"
+  ]
+ },
+ {
+  "id": "ix-0173",
+  "topic": "life",
+  "kind": "multiple",
+  "question": "During your opponent's turn you have 0 Life cards and 32 cards in your trash. Their 6000-power Character attacks your black Leader (5000 power). In the Counter Step you pay 3 DON!! cards and activate EB01-050 ...I Want to Live!! (\"[Counter] If you have 30 or more cards in your trash, add up to 1 card from the top of your deck to the top of your Life cards.\") and add 1 card. You use no other Counters. What happens?",
+  "choices": [
+   "You take 1 damage: the new Life card goes to your hand (you may activate its [Trigger]), and you do not lose.",
+   "You lose the game: you had 0 Life cards when the attack was declared.",
+   "Nothing happens: a Life card added during the battle cannot be taken by that battle's damage.",
+   "You lose the game: an effect cannot add Life cards while you have 0 Life cards."
+  ],
+  "answer": 0,
+  "explanation": "The Counter Step comes before the Damage Step (CR 7-1-3, 7-1-4). The attacker wins if it has 0 Life \"at the point when it is determined that damage will be dealt\", which is in the Damage Step (CR 7-1-4-1-1-1). By then you have 1 Life card, so the damage moves it to your hand (CR 7-1-4-1-1-2) and, if it has a [Trigger], you may activate it (CR 10-1-5-1). The defeat condition needs damage while you have 0 Life cards (CR 1-2-1-1-1).",
+  "cards": [
+   "EB01-050"
+  ],
+  "rules": [
+   "7-1-3",
+   "7-1-4",
+   "7-1-4-1-1-1",
+   "7-1-4-1-1-2",
+   "10-1-5-1",
+   "1-2-1-1-1"
+  ]
+ },
+ {
+  "id": "ix-0174",
+  "topic": "event",
+  "kind": "multiple",
+  "question": "Your Leader is OP14-041 Boa Hancock (blue/yellow) and you have 2 Life cards. In your Main Phase you activate OP13-057 If I Bowed Down to Power, What's the Point in Living? (\"[Main] You may rest 1 of your DON!! cards: If you have 1 or less Life cards, your opponent cannot activate [Blocker] whenever your Leader attacks during this turn.\"), paying its cost and resting 1 DON!! card. Then you play OP12-100 Sabo and pay its [On Play] cost (\"You may add 1 card from the top of your Life cards to your hand: Draw 2 cards and trash 1 card from your hand.\"), so you have 1 Life card. Your Leader then attacks your opponent's Leader. Can your opponent activate the [Blocker] of their active Character?",
+  "choices": [
+   "No: you now have 1 Life card, so the Event's effect applies to this attack.",
+   "No: the Event's effect waits during the turn until its condition is met.",
+   "Yes: the condition was checked when the Event resolved, and with 2 Life cards it created no effect.",
+   "Yes: a [Blocker] restriction from a [Main] Event ends as soon as you play a Character."
+  ],
+  "answer": 2,
+  "explanation": "The text after \"If\" is resolved only if the clause is fulfilled at that moment (CR 8-3-3, 4-10-1). When the Event resolved you had 2 Life cards, so nothing happened and no continuous effect was created (compare the official FAQ of OP02-023: \"If you have 3 or less Life cards\" refers to your current number, and with more nothing happens). Losing a Life card later does not bring the effect back. Had you paid Sabo's cost first and then activated the Event with 1 Life card, the restriction would last for the turn (CR 8-1-4-2).",
+  "cards": [
+   "OP14-041",
+   "OP13-057",
+   "OP12-100"
+  ],
+  "rules": [
+   "8-3-3",
+   "4-10-1",
+   "8-1-4-2"
+  ]
+ },
+ {
+  "id": "ix-0175",
+  "topic": "life",
+  "kind": "multiple",
+  "question": "Your Leader is OP17-099 Charlotte Linlin (you do not use its [When Attacking]). Your opponent's Leader is OP05-098 Enel (\"[Opponent's Turn] [Once Per Turn] When your number of Life cards becomes 0, add 1 card from the top of your deck to the top of your Life cards. Then, trash 1 card from your hand.\"), not used yet this turn, and they have 1 Life card. In your Main Phase you play OP17-112 Charlotte Linlin and its [On Play] (\"Draw 1 card, then choose one: ... • Add up to 1 card from the top of your opponent's Life cards to the owner's hand.\") takes their last Life card. Then your Leader attacks their Leader and wins the battle. What happens?",
+  "choices": [
+   "Your opponent loses the game: they had 0 Life cards after Linlin's effect.",
+   "Enel's effect does not activate, because their Life did not reach 0 through damage.",
+   "Your opponent may activate the [Trigger] of the Life card that Linlin moved to their hand.",
+   "Enel's effect gave them 1 Life card, so they take 1 damage and do not lose."
+  ],
+  "answer": 3,
+  "explanation": "Enel's effect activates whenever its Life count becomes 0, by any means, during the turn of Enel's opponent (CR 8-1-3-1, 10-2-12-1): this is your turn, so it adds 1 card from their deck to their Life and they trash 1 card from their hand. When your Leader's attack deals damage they have 1 Life card, so they take it and do not lose (CR 7-1-4-1-1-1, 7-1-4-1-1-2). A Life card moved by an effect is not damage, so its [Trigger] cannot be activated (CR 10-1-5-1; official General Rules Q&A).",
+  "cards": [
+   "OP17-099",
+   "OP05-098",
+   "OP17-112"
+  ],
+  "rules": [
+   "8-1-3-1",
+   "10-2-12-1",
+   "7-1-4-1-1-1",
+   "7-1-4-1-1-2",
+   "10-1-5-1"
+  ]
+ },
+ {
+  "id": "ix-0176",
+  "topic": "trigger",
+  "kind": "multiple",
+  "question": "During your turn you have EB04-044 Koby (\"[Your Turn] [Once Per Turn] When your opponent's Character is K.O.'d, draw 1 card.\") and your cost-3 Character Y on the field. Your Character attacks your opponent's Leader and wins; the Life card is OP16-114 Laffitte (\"[On K.O.] K.O. up to 1 of your opponent's Characters with a cost of 4 or less.\" / \"[Trigger] Activate this card's [On K.O.] effect.\"). Your opponent activates the [Trigger] and chooses Y. What happens?",
+  "choices": [
+   "Y is K.O.'d and Koby does not draw: Laffitte was never on the field and was not K.O.'d, and Y is your own Character.",
+   "Y is K.O.'d and Koby draws 1 card, because Laffitte's [On K.O.] effect was used.",
+   "Nothing happens: an [On K.O.] effect cannot be used unless Laffitte is K.O.'d.",
+   "Laffitte is played, then K.O.'d by its own effect, so Koby draws 1 card."
+  ],
+  "answer": 0,
+  "explanation": "The [Trigger] activates Laffitte's [On K.O.] effect without Laffitte being played or K.O.'d (CR 10-1-5-1). While its [Trigger] is activated the card is in no area, and afterwards it is trashed (CR 10-1-5-3): only a Character trashed from the field by battle or by an effect is K.O.'d (CR 10-2-1-1, 10-2-1-3). From your opponent's point of view, \"your opponent's Characters\" are yours, so Y is K.O.'d, but Y is not your opponent's Character: Koby's timing is not fulfilled.",
+  "cards": [
+   "EB04-044",
+   "OP16-114"
+  ],
+  "rules": [
+   "10-1-5-1",
+   "10-1-5-3",
+   "10-2-1-1",
+   "10-2-1-3"
+  ]
+ },
+ {
+  "id": "ix-0177",
+  "topic": "life",
+  "kind": "multiple",
+  "question": "Your Leader is OP05-098 Enel (\"[Opponent's Turn] [Once Per Turn] When your number of Life cards becomes 0, add 1 card from the top of your deck to the top of your Life cards. Then, trash 1 card from your hand.\") and you have 1 Life card. In your Main Phase you play OP12-100 Sabo and pay its [On Play] cost (\"You may add 1 card from the top of your Life cards to your hand: ...\"), so you have 0 Life cards. In your opponent's next turn their Character attacks your Leader and wins the battle. What happens?",
+  "choices": [
+   "Enel's effect adds a Life card before the damage, so you take 1 damage and do not lose.",
+   "Enel's effect activated in your turn when you paid Sabo's cost, so you have 1 Life card.",
+   "You lose the game: your Life became 0 during your own turn, when Enel's effect could not activate, and you still have 0 Life cards.",
+   "Nothing happens: you cannot lose to an attack while Enel's effect has not been used this turn."
+  ],
+  "answer": 2,
+  "explanation": "Enel's effect is an auto effect that activates only when its timing happens, \"when your number of Life cards becomes 0\" (CR 8-1-3-1), and only during your opponent's turn (CR 10-2-12-1, 8-3-2-5). Your Life became 0 during your own turn, so it did not activate; in your opponent's turn your Life is already 0 and does not \"become\" 0 again. The attack wins the game because you have 0 Life cards when damage is determined (CR 7-1-4-1-1-1, 1-2-1-1-1).",
+  "cards": [
+   "OP05-098",
+   "OP12-100"
+  ],
+  "rules": [
+   "8-1-3-1",
+   "10-2-12-1",
+   "8-3-2-5",
+   "7-1-4-1-1-1",
+   "1-2-1-1-1"
+  ]
+ },
+ {
+  "id": "ix-0178",
+  "topic": "effects",
+  "kind": "multiple",
+  "question": "Your Leader is OP15-098 Monkey.D.Luffy (yellow) and you have OP12-099 Kalgara on your field (\"[Your Turn] When a card is removed from your or your opponent's Life cards, draw 1 card. Then, you cannot draw cards using your own effects during this turn.\"). In your Main Phase you play OP12-100 Sabo and activate its [On Play] (\"You may add 1 card from the top of your Life cards to your hand: Draw 2 cards and trash 1 card from your hand.\"), paying the cost. How many cards do you draw in total from these effects?",
+  "choices": [
+   "1: Kalgara's effect resolves as soon as the Life card is removed, so Sabo's draw is blocked.",
+   "3: Sabo's effect resolves first (draw 2, trash 1), then Kalgara's effect draws 1.",
+   "2: Kalgara's effect does not activate, because you removed the card yourself.",
+   "0: Kalgara's restriction applies first and blocks Sabo's draw, and Kalgara itself draws nothing after a cost is paid."
+  ],
+  "answer": 1,
+  "explanation": "Kalgara's timing is fulfilled when you pay Sabo's activation cost (CR 8-3-1), and it works for cards removed from your own Life too (official FAQ of Kalgara). An effect whose timing is fulfilled by activating an effect is activated after the resolution of that effect (CR 8-6-3): Sabo draws 2 and trashes 1, then Kalgara draws 1 and only then forbids your own draws for the rest of the turn (CR 8-1-4-2).",
+  "cards": [
+   "OP15-098",
+   "OP12-099",
+   "OP12-100"
+  ],
+  "rules": [
+   "8-3-1",
+   "8-6-3",
+   "8-1-4-2"
+  ]
+ },
+ {
+  "id": "ix-0179",
+  "topic": "battle",
+  "kind": "multiple",
+  "question": "During your turn your OP04-047 Ice Oni (0 power; \"[Your Turn] At the end of a battle in which this Character battles your opponent's Character with a cost of 5 or less, place the opponent's Character you battled with at the bottom of the owner's deck.\"), with no DON!! cards given, attacks your opponent's rested OP03-079 Vergo (cost 5, 5000 power, \"[DON!! x1] This Character cannot be K.O.'d in battle.\"), which still has 1 DON!! card given from your opponent's turn. Nobody uses Counters or other effects. What happens?",
+  "choices": [
+   "Nothing: Ice Oni lost the battle, so its effect does not apply.",
+   "Vergo is placed at the bottom of its owner's deck at the end of the battle, even though Ice Oni lost.",
+   "Vergo stays: it cannot be K.O.'d in battle, and that also protects it from Ice Oni's effect.",
+   "Ice Oni is K.O.'d for losing the battle, so its effect cannot be resolved."
+  ],
+  "answer": 1,
+  "explanation": "Ice Oni has 0 power and Vergo has 5000 (its given DON!! card adds power only during its owner's turn, CR 6-5-5-2), so Ice Oni loses and nothing happens in the Damage Step; an attacker that loses is not K.O.'d (CR 7-1-4-2). Ice Oni still battled Vergo, and \"at the end of a battle\" effects activate at the End of the Battle whatever the result (CR 7-1-5-2). Placing Vergo at the bottom of the deck is not a K.O. (CR 10-2-1-3), so \"cannot be K.O.'d in battle\" does not stop it. Vergo's DON!! card goes to the cost area rested (CR 6-5-5-4).",
+  "cards": [
+   "OP04-047",
+   "OP03-079"
+  ],
+  "rules": [
+   "6-5-5-2",
+   "7-1-4-2",
+   "7-1-5-2",
+   "10-2-1-3",
+   "6-5-5-4"
+  ]
+ },
+ {
+  "id": "ix-0180",
+  "topic": "ko",
+  "kind": "multiple",
+  "question": "During your turn your ST08-013 Mr.2.Bon.Kurei(Bentham) (6000 power; \"[DON!! x1] At the end of a battle in which this Character battles your opponent's Character, you may K.O. the opponent's Character you battled with. If you do, K.O. this Character.\"), with 1 DON!! card given, attacks your opponent's Leader. Your opponent blocks with OP02-114 Borsalino (5000 power; \"[Opponent's Turn] This Character gains +1000 power and cannot be K.O.'d by effects.\", [Blocker]) and trashes a Character card with a +2000 Counter for Borsalino. What happens at the end of the battle?",
+  "choices": [
+   "You may K.O. Borsalino, and then Bon Kurei is K.O.'d too.",
+   "Bon Kurei's effect does not activate, because it attacked the Leader and not a Character.",
+   "Borsalino cannot be K.O.'d by Bon Kurei's effect, so the \"If you do\" part does not happen: both Characters stay on the field.",
+   "Bon Kurei is K.O.'d, because it lost the battle."
+  ],
+  "answer": 2,
+  "explanation": "Bon Kurei has 7000 power (CR 6-5-5-2). It is your turn, so Borsalino's [Opponent's Turn] applies (CR 10-2-12-1): 5000 + 1000 + 2000 = 8000, and Bon Kurei loses; an attacker that loses is not K.O.'d (CR 7-1-4-2). After the block Borsalino was the card being attacked (CR 10-1-4-1), so Bon Kurei battled an opponent's Character and its effect activates at the End of the Battle (CR 7-1-5-2). A K.O. by Bon Kurei's effect is a K.O. by an effect (CR 10-2-1-1), which Borsalino cannot suffer; an action that cannot be carried out is not performed (CR 1-3-2), so you did not K.O. it and Bon Kurei is not K.O.'d either.",
+  "cards": [
+   "ST08-013",
+   "OP02-114"
+  ],
+  "rules": [
+   "6-5-5-2",
+   "10-2-12-1",
+   "7-1-4-2",
+   "10-1-4-1",
+   "7-1-5-2",
+   "10-2-1-1",
+   "1-3-2"
+  ]
+ },
+ {
+  "id": "ix-0181",
+  "topic": "counter",
+  "kind": "truefalse",
+  "question": "Your Leader is green. During your opponent's turn all DON!! cards in your cost area are rested, and you have an active PRB02-004 Jewelry Bonney ([Blocker]; \"[On Your Opponent's Attack] [Once Per Turn] Set up to 1 of your DON!! cards as active.\"). Your opponent's 6000-power Character attacks your Leader (5000 power) and you set 1 DON!! card as active with Bonney's effect. In the Counter Step, can you activate EB03-020 There You Are, Sore Loser! (cost 1; \"[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. ...\") to give your Leader +2000?",
+  "answer": 0,
+  "explanation": "Yes. [On Your Opponent's Attack] activates in the Attack Step, when the attack is declared (CR 7-1-1-3, 10-2-16-1), so the DON!! card is already active when the Counter Step comes (CR 7-1-3). To activate an Event you rest active DON!! cards in your cost area equal to its cost (CR 2-7-3, 7-1-3-1-2): the DON!! card set as active by Bonney can pay for it. Your Leader then has 7000 power, more than 6000, and the attack fails (CR 7-1-4-2).",
+  "cards": [
+   "PRB02-004",
+   "EB03-020"
+  ],
+  "rules": [
+   "7-1-1-3",
+   "10-2-16-1",
+   "7-1-3",
+   "2-7-3",
+   "7-1-3-1-2",
+   "7-1-4-2"
+  ]
+ },
+ {
+  "id": "ix-0182",
+  "topic": "keywords",
+  "kind": "truefalse",
+  "question": "During your opponent's turn their ST12-008 Roronoa Zoro (\"[DON!! x1] [When Attacking] Rest up to 1 of your opponent's Characters with a cost of 6 or less.\"), with 1 DON!! card given, attacks your Leader. Your active OP15-024 Usopp (cost 4; \"[Opponent's Turn] This Character cannot be rested by your opponent's Leader and Character effects and gains [Blocker].\") cannot be rested by Zoro's [When Attacking]. In the Block Step, can you rest Usopp to activate its [Blocker]?",
+  "answer": 0,
+  "explanation": "Yes. Usopp is protected only from being rested by your opponent's Leader and Character effects, so Zoro's effect leaves it active. [Blocker] is activated by you, resting the card yourself in the Block Step (CR 10-1-4-1, 7-1-2-1): that is not an effect of your opponent's cards, so Usopp's text does not stop it. This is different from an effect that says a Character \"cannot be rested\" at all, which would also stop [Blocker] (official rules Q&A: \"cannot be rested\" effects make Characters \"unable to perform any actions that require them to be rested, such as attacking or activating [Blocker]\"). During your opponent's turn Usopp has [Blocker] (CR 10-2-12-1) and becomes the target of the attack.",
+  "cards": [
+   "ST12-008",
+   "OP15-024"
+  ],
+  "rules": [
+   "10-1-4-1",
+   "7-1-2-1",
+   "10-2-12-1"
+  ]
+ },
+ {
+  "id": "ix-0183",
+  "topic": "battle",
+  "kind": "multiple",
+  "question": "During your opponent's turn their Character attacks your rested OP09-032 Donquixote Rosinante (4000 power; [Blocker]; \"[On Your Opponent's Attack] [Once Per Turn] Set this Character as active.\"). Rosinante's effect sets it as active. You also have another active Character Y with [Blocker]. Which is true?",
+  "choices": [
+   "The attack ends: a Character can only be attacked while it is rested.",
+   "Your opponent must choose a new target, because Rosinante is now active.",
+   "Rosinante can now activate its own [Blocker] and nothing changes.",
+   "The attack goes on against Rosinante; Rosinante cannot block an attack against itself, but you may block with Y."
+  ],
+  "answer": 3,
+  "explanation": "The target must be a rested Character only when it is selected, at the declaration (CR 7-1-1-2). A battle ends early only if the attacking card or the target moves to another area (CR 7-1-1-4); becoming active is only a change of state (CR 4-4-1), so the attack continues against Rosinante. [Blocker] can only be activated when one of your other cards is being attacked (CR 10-1-4-1), so Rosinante cannot block for itself, while Y can take its place. (Rosinante's FAQ lets it block after becoming active when another of your cards is attacked; here it is the target itself, and the official Q&A says the [Blocker] of the card being attacked cannot be activated.)",
+  "cards": [
+   "OP09-032"
+  ],
+  "rules": [
+   "7-1-1-2",
+   "7-1-1-4",
+   "4-4-1",
+   "10-1-4-1"
+  ]
+ },
+ {
+  "id": "ix-0184",
+  "topic": "keywords",
+  "kind": "multiple",
+  "question": "During your turn your OP08-111 S-Shark (\"[DON!! x1] [When Attacking] Your opponent cannot activate [Blocker] during this battle.\"), with 1 DON!! card given, attacks your opponent's Leader. After S-Shark's effect has resolved, your opponent uses their OP04-071 Mr.4(Babe) (\"[On Your Opponent's Attack] DON!! −1: This Character gains [Blocker] and +1000 power during this battle.\"). Can Babe block this attack?",
+  "choices": [
+   "No: your opponent cannot activate any [Blocker] during this battle, including one gained afterwards.",
+   "Yes: Babe gained [Blocker] after S-Shark's effect resolved, so it is not affected.",
+   "Yes: [On Your Opponent's Attack] effects resolve before [When Attacking] effects, so S-Shark's effect never applies.",
+   "No, and Babe's effect cannot even be activated during this battle."
+  ],
+  "answer": 0,
+  "explanation": "[When Attacking] effects activate first in the Attack Step, and [On Your Opponent's Attack] effects activate after them (CR 7-1-1-3, 10-2-16-1). Babe's effect can still be used and gives it [Blocker] and +1000 power, but [Blocker] must be activated in the Block Step (CR 7-1-2-1, 10-1-4-1), and S-Shark's effect forbids your opponent from activating [Blocker] for the whole battle, whenever the [Blocker] was gained. The battle goes on to the Counter Step without a block.",
+  "cards": [
+   "OP08-111",
+   "OP04-071"
+  ],
+  "rules": [
+   "7-1-1-3",
+   "10-2-16-1",
+   "7-1-2-1",
+   "10-1-4-1"
+  ]
+ },
+ {
+  "id": "ix-0186",
+  "topic": "keywords",
+  "kind": "multiple",
+  "question": "Your Leader is OP11-041 Nami (\"[DON!! x1] [On Your Opponent's Attack] [Once Per Turn] You may trash 1 card from your hand: This Leader gains +2000 power during this turn.\"), with 1 DON!! card given during your previous turn. You have an active OP11-057 Pedro (\"If you have 4 or less cards in your hand, this Character gains [Blocker].\") and exactly 5 cards in hand. Your opponent's Character attacks your Leader. Can Pedro block this attack?",
+  "choices": [
+   "No: Pedro did not have [Blocker] when the attack was declared.",
+   "Yes, if you use Nami's effect in the Attack Step and trash 1 card: with 4 cards in hand, Pedro has [Blocker] in the Block Step.",
+   "Yes, but only by trashing a card from your hand at the start of the Block Step, without any effect.",
+   "No: Nami's [DON!! x1] condition cannot be met during your opponent's turn."
+  ],
+  "answer": 1,
+  "explanation": "DON!! cards given during your turn stay given until your own next Refresh Phase (CR 6-2-3), so Nami meets [DON!! x1] (CR 8-3-2-3). [On Your Opponent's Attack] activates in the Attack Step, after the attack is declared (CR 7-1-1-3, 10-2-16-1), so the Block Step comes after it. Pedro's text is a permanent effect with a condition, checked continuously (CR 8-1-3-3-2): with 4 cards in hand it has [Blocker] in the Block Step and can rest to become the new target (CR 7-1-2-1, 10-1-4-1). There is no rule that lets you trash cards from your hand at will.",
+  "cards": [
+   "OP11-041",
+   "OP11-057"
+  ],
+  "rules": [
+   "6-2-3",
+   "8-3-2-3",
+   "7-1-1-3",
+   "10-2-16-1",
+   "8-1-3-3-2",
+   "7-1-2-1",
+   "10-1-4-1"
+  ]
+ },
+ {
+  "id": "ix-0187",
+  "topic": "keywords",
+  "kind": "truefalse",
+  "question": "During your opponent's turn you have 6 cards in hand and an active OP11-058 Monkey.D.Luffy (\"If you have 5 or more cards in your hand, this Character cannot attack.\" / [Blocker]). Your opponent's Character attacks your Leader. Can you activate Luffy's [Blocker]?",
+  "answer": 0,
+  "explanation": "Yes. \"Cannot attack\" only stops Luffy from declaring an attack, which the turn player does by resting an active Character in their Main Phase (CR 7-1, 7-1-1-1). [Blocker] is a different action: in the Block Step you rest the active [Blocker] card and it becomes the new target (CR 10-1-4-1, 7-1-2-1). Unlike an effect that says \"cannot be rested\" (which does stop [Blocker], official rules Q&A: \"cannot be rested\" effects make Characters \"unable to perform any actions that require them to be rested, such as attacking or activating [Blocker]\"), nothing here stops Luffy from being rested.",
+  "cards": [
+   "OP11-058"
+  ],
+  "rules": [
+   "7-1",
+   "7-1-1-1",
+   "10-1-4-1",
+   "7-1-2-1"
+  ]
+ },
+ {
+  "id": "ix-0188",
+  "topic": "stage",
+  "kind": "multiple",
+  "question": "You have OP13-078 Oro Jackson in your Stage area (\"[Once Per Turn] When your Character with a type including \"Roger Pirates\" is removed from the field by your opponent's effect, add up to 1 DON!! card from your DON!! deck and rest it.\"). Your DON!! deck still has cards and the effect has not been used this turn. In which case does Oro Jackson's effect activate?",
+  "choices": [
+   "During your turn, your opponent uses a [Counter] Event that K.O.s your attacking {Roger Pirates} Character.",
+   "During your opponent's turn, their Character attacks your rested {Roger Pirates} Character and K.O.s it in battle.",
+   "You play a sixth Character and trash your {Roger Pirates} Character to make room.",
+   "Your own Character's effect returns your {Roger Pirates} Character to your hand."
+  ],
+  "answer": 0,
+  "explanation": "A K.O. moves the Character from the field to the trash, so it is removed from the field (CR 4-11-2, 10-2-1-2), and a K.O. by a card's effect is \"by an effect\" (CR 10-2-1-1). Oro Jackson has no [Opponent's Turn] condition, so it also works during your own turn, and the [Counter] Event is your opponent's effect. A K.O. in battle is the result of the battle, not of an effect (CR 10-2-1-1, 7-1-4-1-2). Trashing to make room is rule processing, not an effect (CR 3-7-6-1-1). Your own effect is not your opponent's.",
+  "cards": [
+   "OP13-078"
+  ],
+  "rules": [
+   "4-11-2",
+   "10-2-1-2",
+   "10-2-1-1",
+   "7-1-4-1-2",
+   "3-7-6-1-1"
+  ]
+ },
+ {
+  "id": "ix-0189",
+  "topic": "stage",
+  "kind": "multiple",
+  "question": "During your opponent's turn you have an active OP09-080 Thousand Sunny in your Stage area (\"[Opponent's Turn] You may rest this Stage: When your {Straw Hat Crew} type Character is removed from the field by your opponent's effect, add up to 1 DON!! card from your DON!! deck and rest it.\") and 4 cards in your DON!! deck. Your opponent's effect returns 2 of your {Straw Hat Crew} Characters to your hand at the same time. How many DON!! cards can you add with Thousand Sunny?",
+  "choices": [
+   "0: the effect cannot choose between two removed Characters.",
+   "2: the effect activates once for each removed Character.",
+   "1: resting the Stage is the activation cost, and once the Stage is rested it cannot be paid again."
+  ],
+  "answer": 2,
+  "explanation": "Each removal fulfils the activation timing (CR 8-1-3-1), but everything before the colon is an activation cost (CR 8-3-1). After you rest Thousand Sunny for the first activation it is already rested; a card cannot be rested again (CR 1-3-2-1), so the cost of a second activation cannot be paid (CR 8-3-1-3). Only 1 DON!! card is added. The Stage becomes active again only in your own Refresh Phase (CR 6-2-4).",
+  "cards": [
+   "OP09-080"
+  ],
+  "rules": [
+   "8-1-3-1",
+   "8-3-1",
+   "1-3-2-1",
+   "8-3-1-3",
+   "6-2-4"
+  ]
+ },
+ {
+  "id": "ix-0190",
+  "topic": "effects",
+  "kind": "truefalse",
+  "question": "Your Leader is OP12-001 Silvers Rayleigh (\"[Activate: Main] [Once Per Turn] You may reveal 2 Events from your hand: Up to 1 of your Characters with 4000 base power or less gains +2000 power during this turn.\"). You have OP12-004 Kouzuki Oden on your field (3000 power; \"[Activate: Main] [Once Per Turn] You may reveal 2 Events from your hand: This Character gains +2000 power during this turn.\") and exactly 2 Events in your hand. In your Main Phase you use Rayleigh's effect on Oden. Can you then use Oden's effect by revealing the same 2 Events?",
+  "answer": 0,
+  "explanation": "Yes. Revealing the 2 Events is the whole activation cost (CR 8-3-1): they are only shown, not moved. A card in a secret area revealed by a cost is set as unrevealed again once that cost or effect is resolved (CR 11-2-2), and it stays in your hand (CR 3-4-2). So the same 2 Events can pay Oden's cost too, and Oden (3000 base power, CR 4-9-2) gets +2000 twice, for 7000 power.",
+  "cards": [
+   "OP12-001",
+   "OP12-004"
+  ],
+  "rules": [
+   "8-3-1",
+   "11-2-2",
+   "3-4-2",
+   "4-9-2"
+  ]
+ },
+ {
+  "id": "ix-0191",
+  "topic": "deck",
+  "kind": "multiple",
+  "question": "Your Leader is ST22-001 Ace & Newgate (\"[Activate: Main] [Once Per Turn] You may reveal 1 card with a type including \"Whitebeard Pirates\" from your hand: Draw 1 card and place the revealed card at the top of your deck.\"). Your deck has exactly 1 card. You activate the effect. What happens?",
+  "choices": [
+   "You draw the last card: your deck has 0 cards and you lose at once, before the revealed card is placed.",
+   "You draw the last card and then place the revealed card on top: your deck has 1 card and the game goes on.",
+   "You cannot activate the effect while your deck has only 1 card."
+  ],
+  "answer": 0,
+  "explanation": "Effects are carried out in the order written (CR 1-3-7), so the draw comes first. Having 0 cards in your deck is a defeat condition (CR 1-2-1-1-2, 1-2-2-2), and rule processing is resolved immediately when the event occurs, even while other actions are being carried out (CR 9-1-2, 9-2-1-2): you lose before the revealed card goes back. Nothing prevents the activation itself, since the cost (revealing a card) can be paid. Compare P-033 Monkey.D.Luffy, whose official FAQ says you do not lose: there the card goes to the deck as the cost before the draw.",
+  "cards": [
+   "ST22-001"
+  ],
+  "rules": [
+   "1-3-7",
+   "1-2-1-1-2",
+   "1-2-2-2",
+   "9-1-2",
+   "9-2-1-2"
+  ]
+ },
+ {
+  "id": "ix-0192",
+  "topic": "effects",
+  "kind": "multiple",
+  "question": "Your Leader is OP16-079 Yamato (\"When a {Land of Wano} type Character card is played from your trash, that Character gains [Rush] during this turn.\"). You have 5 Characters, including OP10-094 Ryuma ({Land of Wano}, cost 4), which has been on your field since your previous turn. You play OP16-085 Kouzuki Momonosuke (\"[On Play] Play up to 1 {Land of Wano} type Character card with a cost of 6 or less other than [Kouzuki Momonosuke] from your trash.\") and trash Ryuma to make room. Which is correct?",
+  "choices": [
+   "Ryuma cannot be chosen: it was trashed by rule processing during this same play.",
+   "Ryuma can be played as a sixth Character, because an effect plays it.",
+   "Ryuma can be played, but it cannot attack this turn because it was played this turn.",
+   "Ryuma can be played after you trash another of your Characters, and it gains [Rush], so it can attack this turn."
+  ],
+  "answer": 3,
+  "explanation": "To play Momonosuke with 5 Characters you trash 1 of them first (CR 3-7-6-1), so Ryuma is already in the trash when the [On Play] activates and resolves (CR 10-2-6-1); it is now a new card (CR 3-1-6). You have 5 Characters again, so to play Ryuma you trash another one, which can be any of them (CR 3-7-6-1). A played Character normally cannot attack that turn (CR 3-7-4), but Ryuma was played from your trash, so Yamato gives it [Rush] (CR 10-1-1-1).",
+  "cards": [
+   "OP16-079",
+   "OP10-094",
+   "OP16-085"
+  ],
+  "rules": [
+   "3-7-6-1",
+   "10-2-6-1",
+   "3-1-6",
+   "3-7-4",
+   "10-1-1-1"
+  ]
+ },
+ {
+  "id": "ix-0194",
+  "topic": "event",
+  "kind": "truefalse",
+  "question": "Your Leader is OP15-002 Lucy (\"[Activate: Main] [Once Per Turn] If you have activated an Event with a base cost of 3 or more during this turn, draw 1 card.\"). You have 4 Events in your trash, so OP15-021 Just Watch Me, Ace!!! (printed cost 4; \"If you have 4 or more Events in your trash, give this card in your hand −3 cost.\") costs 1. In your Main Phase you activate it from your hand by resting 1 DON!! card. Can you then use Lucy's effect to draw 1 card?",
+  "answer": 0,
+  "explanation": "Yes. \"Base\" refers to the number as it appears on the card (CR 4-9-2): Just Watch Me, Ace!!! has a base cost of 4 even though an effect lowered its cost to 1 while it was in your hand (CR 2-7-6). Using an Event card from your hand is card activation (CR 8-5-2, 2-7-3), so Lucy's condition is met. (Lucy's official FAQ: an Event used through its [Trigger] would not count, but that is not this case.)",
+  "cards": [
+   "OP15-002",
+   "OP15-021"
+  ],
+  "rules": [
+   "4-9-2",
+   "2-7-6",
+   "8-5-2",
+   "2-7-3"
+  ]
+ },
+ {
+  "id": "ix-0195",
+  "topic": "deck",
+  "kind": "multiple",
+  "question": "You activate OP11-081 Cognac Mama-Mash (\"[Main] Choose a cost and reveal 1 card from the top of your opponent's deck. If the revealed card has the chosen cost, K.O. up to 1 of your opponent's Characters with a base cost of 8 or less.\"). You choose 1, and the revealed card is an Event with a cost of 1. Which is correct?",
+  "choices": [
+   "The condition fails: only Character cards are checked for cost.",
+   "The condition is met; afterwards the revealed card is trashed.",
+   "The condition is met; afterwards the revealed card stays on top of your opponent's deck, face-down.",
+   "The condition is met; afterwards your opponent adds the revealed card to their hand."
+  ],
+  "answer": 2,
+  "explanation": "Event and Stage cards have a cost too (CR 2-7-5), so an Event with a cost of 1 has the chosen cost and you may K.O. up to 1 of their Characters with a base cost of 8 or less. Revealing does not move the card: it stays in the deck and is set as unrevealed after the effect (CR 11-2-2, 3-2-2). Nothing in the text moves it, so it remains the top card (as the official FAQs of reveal effects such as ST22-003 Edward.Newgate say: return it to the top face-down).",
+  "cards": [
+   "OP11-081",
+   "ST22-003"
+  ],
+  "rules": [
+   "2-7-5",
+   "11-2-2",
+   "3-2-2"
+  ]
+ },
+ {
+  "id": "ix-0196",
+  "topic": "deck",
+  "kind": "multiple",
+  "question": "You play ST34-003 Charlotte Brulee (\"[On Play] Look at 3 cards from the top of your deck; reveal up to 1 {Big Mom Pirates} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.\") and take a {Big Mom Pirates} card. What must your opponent be shown?",
+  "choices": [
+   "All 3 cards, so they can check your choice.",
+   "Nothing: looking at your own deck is private, including the card you add.",
+   "The card you add, and the order in which you place the other 2 at the bottom.",
+   "Only the card you add; the other 2 go to the bottom unseen, in the order you choose."
+  ],
+  "answer": 3,
+  "explanation": "Only the player of the effect looks at the cards (CR 11-3-1); they stay in the deck while being looked at (CR 11-3-2), and the contents and order of the deck are hidden (CR 3-2-2). The text says \"reveal\", and a card moved from one secret area to another is always revealed (CR 11-2-1), so your opponent sees the {Big Mom Pirates} card you add. You choose the order of the other cards (CR 3-1-7) without showing them.",
+  "cards": [
+   "ST34-003"
+  ],
+  "rules": [
+   "11-3-1",
+   "11-3-2",
+   "3-2-2",
+   "11-2-1",
+   "3-1-7"
+  ]
+ },
+ {
+  "id": "ix-0198",
+  "topic": "effects",
+  "kind": "multiple",
+  "question": "Early in your Main Phase you play EB03-028 Yu, and its [On Play] (\"Trash 1 card from your hand.\") trashes 1 card. Later in the same Main Phase you still have OP14-045 Kuroobi (\"When a card is trashed from your hand by an effect, this Character gains [Rush] during this turn.\") and ST33-004 Borsalino (cost 6; \"During the turn in which a card in your hand is trashed by an effect, give this card in your hand −3 cost.\") in your hand. No other card is trashed from your hand this turn. Which is correct?",
+  "choices": [
+   "Borsalino costs 3, and Kuroobi gains [Rush] if you play it now.",
+   "Borsalino costs 6, and Kuroobi gains [Rush] if you play it now.",
+   "Borsalino costs 3, but Kuroobi played now does not gain [Rush].",
+   "Neither card benefits: the card was trashed before they could react."
+  ],
+  "answer": 2,
+  "explanation": "Borsalino's text works in your hand because the card says so (CR 2-8-2, 1-3-1); it is a permanent effect (CR 8-1-3-3) that looks at the whole turn, so it costs 3. Kuroobi's text is an auto effect that activates when the event happens (CR 8-1-3-1), and Character text is only valid in the Character area (CR 2-8-2): Kuroobi was in your hand when Yu trashed the card, so nothing happened. Played now, it does not gain [Rush] and cannot attack this turn (CR 3-7-4).",
+  "cards": [
+   "EB03-028",
+   "OP14-045",
+   "ST33-004"
+  ],
+  "rules": [
+   "2-8-2",
+   "1-3-1",
+   "8-1-3-3",
+   "8-1-3-1",
+   "3-7-4"
+  ]
+ },
+ {
+  "id": "ix-0200",
+  "topic": "effects",
+  "kind": "truefalse",
+  "question": "Your Leader is OP17-020 Shanks (green). During your turn you play OP14-031 Nami (\"[On Play] Rest up to 2 of your opponent's Characters with a cost of 8 or less. Then, set up to 5 of your DON!! cards as active at the end of this turn.\") and resolve its [On Play], resting your opponent's cost-3 Character. You already have OP04-034 Lao.G on your field (\"[End of Your Turn] If you have 3 or more active DON!! cards, K.O. up to 1 of your opponent's rested Characters with a cost of 3 or less.\"). When your End Phase begins, all of your DON!! cards are rested and no other effect will set them as active. Does Lao.G K.O. the rested cost-3 Character?",
+  "answer": 1,
+  "explanation": "No. In the End Phase the [End of Your Turn] effects are activated first (CR 6-6-1-1). Only after all of that processing is completed are the effects due \"at the end of this turn\" processed, such as Nami's \"set up to 5 of your DON!! cards as active\" (CR 6-6-1-2). When Lao.G checks its condition you have 0 active DON!! cards, so it does not K.O. anything. Only DON!! cards set as active by another [End of Your Turn] effect would have counted.",
+  "cards": [
+   "OP17-020",
+   "OP14-031",
+   "OP04-034"
+  ],
+  "rules": [
+   "6-6-1-1",
+   "6-6-1-2"
+  ]
+ },
+ {
+  "id": "ix-0201",
+  "topic": "keywords",
+  "kind": "multiple",
+  "question": "Your Leader is OP14-040 Jinbe (\"[Activate: Main] You may trash 1 card from your hand: Give up to 2 rested DON!! cards to 1 of your {Fish-Man} or {Merfolk} type Leader or Character cards.\"). During your turn you play OP14-049 Jinbe ({Fish-Man}, 10000 power, no [Rush]; \"When a card is trashed from your hand by an effect, this Character gains [Rush] during this turn.\") and do not use its [On Play]. You still have cards in hand and at least 2 rested DON!! cards in your cost area. You then activate your Leader's effect, trash 1 card from your hand and give 2 rested DON!! cards to the Jinbe you just played. Can that Jinbe attack this turn?",
+  "choices": [
+   "No: the card was trashed to pay a cost, not by an effect.",
+   "No: [Rush] gained after a Character is played does not let it attack that turn.",
+   "Yes, with 12000 power: the cost of the Leader's effect is part of that effect, so the card was trashed by an effect.",
+   "Yes, but with 10000 power: DON!! cards given by an effect do not add power."
+  ],
+  "answer": 2,
+  "explanation": "An effect is the command issued by a card's text together with its cost (CR 8-1-1), so trashing a card to pay the Leader's [Activate: Main] is a card trashed from your hand by an effect. The Character Jinbe gains [Rush] for the turn and can attack although it was played this turn (CR 10-1-1-1, CR 3-7-4). It has 2 DON!! cards given, so it attacks with 10000 + 2000 = 12000 power during your turn (CR 6-5-5-2).",
+  "cards": [
+   "OP14-040",
+   "OP14-049"
+  ],
+  "rules": [
+   "8-1-1",
+   "10-1-1-1",
+   "3-7-4",
+   "6-5-5-2"
+  ]
+ },
+ {
+  "id": "ix-0203",
+  "topic": "don",
+  "kind": "multiple",
+  "question": "Your Leader is OP11-062 Charlotte Katakuri ({Big Mom Pirates}; \"[When Attacking]/[On Your Opponent's Attack] [Once Per Turn] DON!! −1: Look at 1 card from the top of your opponent's deck. Then, this Leader gains +1000 power during this battle.\") and you have EB03-033 Charlotte Brulee on your field (\"[Opponent's Turn] [Once Per Turn] When a DON!! card on your field is returned to your DON!! deck by your effect, if your Leader has the {Big Mom Pirates} type, add up to 1 DON!! card from your DON!! deck and rest it.\"). Your DON!! deck is not empty. During your opponent's turn their Leader has the {Impel Down} type and they play OP16-074 Magellan (\"[On Play] If your Leader has the {Impel Down} type, your opponent returns 1 DON!! card from their field to their DON!! deck.\"); you choose and return 1 of your DON!! cards. Later that turn they attack your Leader and you pay Katakuri's DON!! −1. When does Brulee add a DON!! card?",
+  "choices": [
+   "Only after Magellan's effect, because you chose the DON!! card yourself.",
+   "After both: two different DON!! cards were returned.",
+   "Never: DON!! cards returned during your opponent's turn do not count.",
+   "Only after Katakuri's DON!! −1, because Magellan's effect is your opponent's effect."
+  ],
+  "answer": 3,
+  "explanation": "Brulee only reacts to DON!! cards returned by your effect. Magellan's [On Play] is your opponent's effect even if you are the one who picks the DON!! card, so Brulee does not activate and its [Once Per Turn] is still unused. DON!! −1 is the cost of Katakuri's effect, and a cost is part of the effect (CR 8-1-1, CR 10-2-10-1), so that DON!! card is returned by your effect during your opponent's turn (CR 10-2-12-1). Brulee activates then and adds 1 rested DON!! card (CR 10-2-13-1).",
+  "cards": [
+   "OP11-062",
+   "EB03-033",
+   "OP16-074"
+  ],
+  "rules": [
+   "8-1-1",
+   "10-2-10-1",
+   "10-2-12-1",
+   "10-2-13-1"
+  ]
+ },
+ {
+  "id": "ix-0204",
+  "topic": "cost",
+  "kind": "multiple",
+  "question": "Your Leader is ST30-001 Luffy & Ace (Red/Green). During your turn you have 6 DON!! cards on your field, all active in your cost area, and no other cost effects apply. In your hand is OP16-015 Monkey.D.Luffy (red, cost 4; \"If your Leader's card name includes \"Ace\" and you have 6 or more DON!! cards on your field, give this card in your hand −2 cost.\"). How many DON!! cards must you rest to play it?",
+  "choices": [
+   "2",
+   "4: your Leader's name is [Luffy & Ace], not [Portgas.D.Ace].",
+   "4: the cost reduction only applies once the card is on the field.",
+   "0"
+  ],
+  "answer": 0,
+  "explanation": "Text in quotation marks refers to card names that contain that text (CR 2-1-2-1), and \"Luffy & Ace\" contains \"Ace\". You have 6 DON!! cards on your field (CR 3-1-2), and this effect says it works on the card in your hand, so it applies there (CR 2-8-2). Its cost becomes 4 − 2 = 2.",
+  "cards": [
+   "ST30-001",
+   "OP16-015"
+  ],
+  "rules": [
+   "2-1-2-1",
+   "3-1-2",
+   "2-8-2"
+  ]
+ },
+ {
+  "id": "ix-0205",
+  "topic": "leader",
+  "kind": "multiple",
+  "question": "Your Leader is OP18-022 Monkey.D.Luffy (5000 power; \"[DON!! x3] [When Attacking] [Once Per Turn] You may set this Leader as active. If you do, this Leader will not become active in your next Refresh Phase.\") with no DON!! cards given. During your turn you have 3 or more rested DON!! cards in your cost area and no active ones. You play OP18-029 Tony Tony.Chopper ([Rush]; \"[When Attacking] [Once Per Turn] Give up to 3 rested DON!! cards to your Leader and set this Character as active. ...\") and attack with it, giving 3 rested DON!! cards to Luffy. After that battle Luffy attacks. What happens?",
+  "choices": [
+   "Luffy attacks with 5000 power: DON!! cards cannot be given during a battle.",
+   "Luffy attacks with 8000 power, but [DON!! x3] is not met because the DON!! cards were given by an effect.",
+   "Luffy attacks with 8000 power and its [When Attacking] can activate: it may set itself as active.",
+   "Luffy cannot attack: it has DON!! cards that were given during another card's attack."
+  ],
+  "answer": 2,
+  "explanation": "Giving DON!! cards as a Main Phase action (CR 6-5-2, 6-5-5-1) is not possible during a battle, but an effect can give DON!! cards whenever it resolves: Chopper's [When Attacking] gives 3 rested DON!! cards to the Leader. [DON!! xX] only checks how many DON!! cards are given to the card (CR 8-3-2-3), whatever gave them, so Luffy has [DON!! x3] and +3000 during your turn (CR 6-5-5-2). It attacks with 8000 power and may set itself as active.",
+  "cards": [
+   "OP18-022",
+   "OP18-029"
+  ],
+  "rules": [
+   "6-5-2",
+   "6-5-5-1",
+   "8-3-2-3",
+   "6-5-5-2"
+  ]
+ },
+ {
+  "id": "ix-0206",
+  "topic": "effects",
+  "kind": "truefalse",
+  "question": "Your Leader is OP15-001 Krieg (Red/Green). During your turn your opponent has an active Character with 1 DON!! card given (from their own turn) and 2 rested DON!! cards in their cost area. You play OP15-025 Kuro (\"[On Play] Give up to 2 DON!! cards from your opponent's cost area to 1 of your opponent's Characters. Then, at the end of this turn, up to 1 rested Character with 3 or more DON!! cards given will not become active in your opponent's next Refresh Phase.\") and give both rested DON!! cards to that Character, which is still active. Then you play OP15-027 Dracule Mihawk (\"[On Play] Rest up to 1 of your opponent's Characters with a DON!! card given.\") and rest it. At the end of your turn, can you choose that Character with Kuro's effect?",
+  "answer": 0,
+  "explanation": "Yes. Kuro's second part is processed only at the end of the turn (CR 6-6-1-2), and the Character is chosen when that part is resolved (CR 8-4-4), not when Kuro was played. At that point it is rested and has 3 DON!! cards given (1 + 2: the given DON!! cards only go back in their owner's Refresh Phase, CR 6-2-3), so it will not become active in your opponent's next Refresh Phase. (As the official FAQ of OP14-031 Nami says for a similar \"at the end of this turn\" effect, the cards are selected at the end of the turn.)",
+  "cards": [
+   "OP15-001",
+   "OP15-025",
+   "OP15-027"
+  ],
+  "rules": [
+   "6-6-1-2",
+   "8-4-4",
+   "6-2-3"
+  ]
  }
 ]

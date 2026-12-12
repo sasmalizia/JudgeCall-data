@@ -5,8 +5,8 @@
    "sha256": "79104c41ff767ceb9511b6ee03c9d62a6237048906e6916ec14ada7302881279"
   },
   "cards.json": {
-   "bytes": 1525875,
-   "sha256": "cb598e1eb96bcc555e23dd7f8b31a5c089406ee842cc8ab378f3dc7e5c41f53f"
+   "bytes": 1546169,
+   "sha256": "546e27c833236320b447a22abdea331af60774e6741ddd54a664d97a0ee840bd"
   },
   "comprehensive_rules.json": {
    "bytes": 70848,
@@ -29,8 +29,8 @@
    "sha256": "f25dea6d72e17045e4aa249ef99614380c3b43f0d5a980976f4b366bae3cec35"
   },
   "quiz_cards.json": {
-   "bytes": 144431,
-   "sha256": "b6eb2f823288250606628a867771ca1c4e898d9ff9fab76c74951bc0f5c258d0"
+   "bytes": 219240,
+   "sha256": "0272e6daa285706967a33eade21599bcc3cdd3c5ba8ab1a5253136d441afe024"
   },
   "sets.json": {
    "bytes": 4838,
@@ -41,7 +41,7 @@
    "sha256": "97088534b2f84759254f86f4edbaff2b036fbb1f3ee5f8bed97b0cd3354e631f"
   }
  },
- "generated": "2026-12-11T21:05:17Z",
+ "generated": "2026-12-12T19:46:16Z",
  "schema": 1,
  "sources": {
   "faq_op15-eb04.pdf": "20260313",

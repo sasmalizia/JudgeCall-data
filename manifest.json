@@ -5,8 +5,8 @@
    "sha256": "79104c41ff767ceb9511b6ee03c9d62a6237048906e6916ec14ada7302881279"
   },
   "cards.json": {
-   "bytes": 1546169,
-   "sha256": "546e27c833236320b447a22abdea331af60774e6741ddd54a664d97a0ee840bd"
+   "bytes": 1492821,
+   "sha256": "b55acfa462506866595b7fca9d51b0c8afceb21424b6d2606ba071127b283d7e"
   },
   "comprehensive_rules.json": {
    "bytes": 70848,
@@ -33,15 +33,15 @@
    "sha256": "0272e6daa285706967a33eade21599bcc3cdd3c5ba8ab1a5253136d441afe024"
   },
   "sets.json": {
-   "bytes": 4838,
-   "sha256": "83c1f293ba213ce6e883d08d3ae2d9877814ce2f9b7a92c155dbaa68bb9aea6d"
+   "bytes": 5010,
+   "sha256": "fb8dd2f9ab2bfd256996063dc87fccb6094caeac3d23787e1bb5dfebbbed13aa"
   },
   "tournament_rules.json": {
    "bytes": 106137,
    "sha256": "97088534b2f84759254f86f4edbaff2b036fbb1f3ee5f8bed97b0cd3354e631f"
   }
  },
- "generated": "2026-12-12T19:46:16Z",
+ "generated": "2026-12-16T00:29:20Z",
  "schema": 1,
  "sources": {
   "faq_op15-eb04.pdf": "20260313",

@@ -1,0 +1,685 @@
+[
+ {
+  "date": "2026-12-18",
+  "title": "Version 0.15.5 · news inside the app",
+  "app": [
+   "News: articles from the official website now open inside the app, with their pictures and links. Links to the card list, surveys and other sites still open on the website (marked with the external-link icon)."
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Version 0.15.4 · smoother web app",
+  "app": [
+   "News: each item now shows its picture from the official website.",
+   "Web app: now runs on WebAssembly in Chrome, Edge and Firefox, for smoother scrolling and faster pages. Other browsers keep working as before."
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Version 0.15.3 · News",
+  "app": [
+   "News (Home → News): the latest news from the official One Piece Card Game website. Tap one to open it.",
+   "What's new now lists every version since the first one."
+  ]
+ },
+ {
+  "date": "2026-12-18",
+  "title": "Version 0.15.2 · new errata",
+  "app": [
+   "This What's new page: it opens once after every update, and stays in Settings → What's new.",
+   "New errata now arrive the morning after Bandai announces them (news notices), not weeks later on the errata page."
+  ],
+  "changes": [
+   {
+    "type": "errata",
+    "action": "added",
+    "id": "OP18-005",
+    "title": "OP18-005 Kung Fu Jugon",
+    "detail": "December 18, 2026 · [Your Turn] This Character gains +1000 power for each of your [Kung Fu…"
+   },
+   {
+    "type": "errata",
+    "action": "added",
+    "id": "EB05-033",
+    "title": "EB05-033 Nico Robin",
+    "detail": "October 23, 2026 · Nico Robin"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Data update",
+  "changes": [
+   {
+    "type": "set",
+    "action": "added",
+    "id": "ST38",
+    "title": "ST38 Baroque Works",
+    "detail": "2026-12-18"
+   },
+   {
+    "type": "set",
+    "action": "added",
+    "id": "ST37",
+    "title": "ST37 The Desert Princess and the Pirates",
+    "detail": "2026-12-18"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-15",
+  "title": "Version 0.15.1",
+  "app": [
+   "Card images now come from the official One Piece Card Game website.",
+   "Settings → Privacy & legal: no cookies, no account, what stays on your device.",
+   "No more requests to Google for missing fonts."
+  ]
+ },
+ {
+  "date": "2026-12-14",
+  "title": "Version 0.15.0 · shared timers",
+  "app": [
+   "Share a round timer (also one following MultiTimer): Tools → ⋮ → Share… gives a link and a 6-letter code.",
+   "Anyone with the link sees the timer full screen (good for a room display) or follows it in JudgeCall with alarms."
+  ]
+ },
+ {
+  "date": "2026-12-12",
+  "title": "Data update · cards from the official card list",
+  "app": [
+   "Card data now comes first from the official card list: missing starter decks and promos added."
+  ],
+  "changes": [
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP03-019",
+    "title": "OP03-019 Fiery Doll",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP03-028",
+    "title": "OP03-028 Jango",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP03-047",
+    "title": "OP03-047 Zeff",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP03-073",
+    "title": "OP03-073 Hull Dismantler Slash",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP03-074",
+    "title": "OP03-074 Top Knot",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP03-095",
+    "title": "OP03-095 Soap Sheep",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP03-098",
+    "title": "OP03-098 Enies Lobby",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP06-009",
+    "title": "OP06-009 Shuraiya",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP09-058",
+    "title": "OP09-058 Special Muggy Ball",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP11-020",
+    "title": "OP11-020 X Calibur",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "OP13-077",
+    "title": "OP13-077 Go All the Way to the Top!!",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "P-025",
+    "title": "P-025 Smoker",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "P-027",
+    "title": "P-027 General Franky",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "P-062",
+    "title": "P-062 Hody & Hyouzou",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "P-162",
+    "title": "P-162 Mr.Prince",
+    "detail": "Pirates Party 2027 Vol. 1"
+   },
+   {
+    "type": "card",
+    "action": "changed",
+    "id": "ST02-013",
+    "title": "ST02-013 Eustass\"Captain\"Kid",
+    "detail": "Card text updated"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST14-004",
+    "title": "ST14-004 Jinbe",
+    "detail": "3D2Y (ST14)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST14-005",
+    "title": "ST14-005 Tony Tony.Chopper",
+    "detail": "3D2Y (ST14)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST14-006",
+    "title": "ST14-006 Nami",
+    "detail": "3D2Y (ST14)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST14-008",
+    "title": "ST14-008 Haredas",
+    "detail": "3D2Y (ST14)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST14-011",
+    "title": "ST14-011 Heracles",
+    "detail": "3D2Y (ST14)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST14-015",
+    "title": "ST14-015 Gum-Gum Diable Three-Swords Style Mouten Jet Six Hundred Pound Phoenix Cannon",
+    "detail": "3D2Y (ST14)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-001",
+    "title": "ST37-001 Monkey.D.Luffy",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-002",
+    "title": "ST37-002 Usopp",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-003",
+    "title": "ST37-003 Sanji",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-004",
+    "title": "ST37-004 Tony Tony.Chopper",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-005",
+    "title": "ST37-005 Nami",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-006",
+    "title": "ST37-006 Portgas.D.Ace",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-007",
+    "title": "ST37-007 Monkey.D.Luffy",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-008",
+    "title": "ST37-008 Roronoa Zoro",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-009",
+    "title": "ST37-009 Igaram",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-010",
+    "title": "ST37-010 Koza",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-011",
+    "title": "ST37-011 Smoker",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-012",
+    "title": "ST37-012 Chaka & Pell",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-013",
+    "title": "ST37-013 Nefeltari Vivi & Karoo",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-014",
+    "title": "ST37-014 Eyelashes",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-015",
+    "title": "ST37-015 You're the One Who's a Minnow!!!",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-016",
+    "title": "ST37-016 You Still Don't Get It!!",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST37-017",
+    "title": "ST37-017 I'm Gonna Defeat You!!!",
+    "detail": "The Desert Princess and the Pirates (ST37)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-001",
+    "title": "ST38-001 Mr.0(Crocodile)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-002",
+    "title": "ST38-002 Ms. Wednesday",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-003",
+    "title": "ST38-003 Ms. All Sunday",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-004",
+    "title": "ST38-004 Miss.Goldenweek(Marianne)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-005",
+    "title": "ST38-005 Miss Doublefinger(Zala)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-006",
+    "title": "ST38-006 Miss.Valentine(Mikita)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-007",
+    "title": "ST38-007 Miss.MerryChristmas(Drophy)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-008",
+    "title": "ST38-008 Mr.0(Crocodile)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-009",
+    "title": "ST38-009 Mr.1(Daz.Bonez)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-010",
+    "title": "ST38-010 Mr.2.Bon.Kurei(Bentham)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-011",
+    "title": "ST38-011 Mr.3(Galdino)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-012",
+    "title": "ST38-012 Mr.4(Babe)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-013",
+    "title": "ST38-013 Mr.5(Gem)",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-014",
+    "title": "ST38-014 Mr.9",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-015",
+    "title": "ST38-015 Don't Be So Full of Yourself. Fish Bait.",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-016",
+    "title": "ST38-016 Do You Realize Who I Am?!",
+    "detail": "Baroque Works (ST38)"
+   },
+   {
+    "type": "card",
+    "action": "added",
+    "id": "ST38-017",
+    "title": "ST38-017 I've Won. Soon the Poison Will Start to Take Effect.",
+    "detail": "Baroque Works (ST38)"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-11",
+  "title": "Versions 0.13 and 0.14 · Quiz and call assistant",
+  "app": [
+   "Quiz (Home → Quiz): official Rules Q&A, card FAQ, Tournament Rules and card interactions, in sessions of 10 or 20.",
+   "Call assistant: Judge call records start and end time, guides you to the infraction and penalty, warns about repeated infractions."
+  ],
+  "changes": [
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST37-001",
+    "title": "ST37-001 Monkey.D.Luffy",
+    "detail": "When using this Leader, can I have multi-type {Alabasta} type cards in my deck? For exampl…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST37-001",
+    "title": "ST37-001 Monkey.D.Luffy",
+    "detail": "I use this [When Attacking] effect to draw 2 cards, making it so my hand has 8 cards or mo…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST37-009",
+    "title": "ST37-009 Igaram",
+    "detail": "If this Character itself would be removed from the field by my opponent's effect, can I st…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST37-009",
+    "title": "ST37-009 Igaram",
+    "detail": "If this Character and one other Character with the {Alabasta} type would be simultaneously…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST37-010",
+    "title": "ST37-010 Koza",
+    "detail": "Which player chooses what cards are trashed when this card's [On K.O.] effect is activated…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST37-013",
+    "title": "ST37-013 Nefeltari Vivi & Karoo",
+    "detail": "Regarding the \"your opponent trashes 1 card from their hand\" from this card's [Activate: M…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST37-014",
+    "title": "ST37-014 Eyelashes",
+    "detail": "If this Character is the only Character I have in play, will this Character still gain [Bl…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST37-015",
+    "title": "ST37-015 You're the One Who's a Minnow!!!",
+    "detail": "If I have 0 Characters, can I still use this [Counter] effect to give up to 1 of my Leader…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST37-017",
+    "title": "ST37-017 I'm Gonna Defeat You!!!",
+    "detail": "If I have 0 Characters, can I still use this [Main] effect to trash up to 1 of my opponent…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST38-001",
+    "title": "ST38-001 Mr.0(Crocodile)",
+    "detail": "If I have no cards in my hand, can I still use this [When Attacking] effect to draw 1 card…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST38-001",
+    "title": "ST38-001 Mr.0(Crocodile)",
+    "detail": "When using this [Activate: Main] effect to K.O. a Character with an [On K.O.] effect, do I…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST38-003",
+    "title": "ST38-003 Ms. All Sunday",
+    "detail": "Can I use this [On K.O.] effect to give up to 1 of my opponent's Characters −2000 without …"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST38-005",
+    "title": "ST38-005 Miss Doublefinger(Zala)",
+    "detail": "When placing the 3 cards I looked at using this [On Play]/[On K.O.] effect, can I split th…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST38-007",
+    "title": "ST38-007 Miss.MerryChristmas (Drophy)",
+    "detail": "If I have 4 cards in my hand, then use the [Activate: Main] effect of my Leader \"ST38-001 …"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST38-013",
+    "title": "ST38-013 Mr.5(Gem)",
+    "detail": "Regarding this [On K.O.] effect's \"your opponent trashes 2 cards from their hand\", which p…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST38-016",
+    "title": "ST38-016 Do You Realize Who I Am?!",
+    "detail": "I have 9 cards in my trash, then use this card from my hand and activate its [Counter] eff…"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST38-017",
+    "title": "ST38-017 I've Won. Soon the Poison Will Start to Take Effect.",
+    "detail": "Can I still use this [Main] effect to K.O. up to 1 of my Characters with a type including …"
+   },
+   {
+    "type": "faq",
+    "action": "added",
+    "id": "ST38-017",
+    "title": "ST38-017 I've Won. Soon the Poison Will Start to Take Effect.",
+    "detail": "Can I use this [Main] effect to K.O. 1 of my opponent's Characters with a cost of 5 or les…"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Version 0.12 · desktop layout",
+  "app": [
+   "On a computer or tablet the web app uses the whole screen: side bar, card details next to the list, rules with a table of contents."
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Version 0.11",
+  "app": [
+   "Notes → ⋮: export/import a backup of the event and copy an event report.",
+   "Settings → Send feedback, and a welcome page on first start."
+  ]
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Version 0.10.4",
+  "app": [
+   "Rule search: the exact rule number comes first, then its sub-rules.",
+   "The rule you jump to is highlighted in a readable light yellow."
+  ]
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Version 0.10 · new look",
+  "app": [
+   "New design: each section has its own colour; Home shows the round at a glance with quick buttons.",
+   "Card list with thumbnails and colour dots.",
+   "Timers belong to the round, not to a table: no show, judge call and time extension ask for the table."
+  ]
+ },
+ {
+  "date": "2026-12-05",
+  "title": "Versions 0.6.2–0.9 · ban list and time extensions",
+  "app": [
+   "Ban list from the official website: page with banned cards and pairs, badges in the card list, \"Ban list\" filter.",
+   "Time extensions per table: \"Give +N min\" records the table, minutes and reason, with its own countdown and alarm after the round."
+  ]
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Versions 0.5–0.6 · Penalty guide, calls, Settings",
+  "app": [
+   "Penalty guide: penalty levels (TRM 7.2) and every infraction (TRM 7.4) with search.",
+   "Favourites: long-press a rule, star a card or an infraction.",
+   "Judge call log in Notes, ready to copy for Discord.",
+   "Settings: timer alerts, preset lengths, Discord messages, text size, theme.",
+   "Web app for iPhone published."
+  ]
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Versions 0.2–0.4 · first release",
+  "app": [
+   "Comprehensive Rules and Tournament Rules: tap a rule number to jump to it, \"Back\" to return.",
+   "Cards with text, official FAQ and errata; search by name, number or text.",
+   "Round timer with automatic overtime, no-show checks (TRM 7.4.2) and judge calls; can follow a MultiTimer board.",
+   "Notes: no shows per round, ready to copy for Discord.",
+   "Game data updated automatically every day; light and dark theme."
+  ]
+ }
+]

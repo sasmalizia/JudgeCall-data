@@ -1,5 +1,25 @@
 [
  {
+  "date": "December 18, 2026",
+  "cardNo": "OP18-005",
+  "name": "Kung Fu Jugon",
+  "parallel": false,
+  "oldText": "[Your Turn] This Character gains +1000 power for every [Kung Fu Jugon].",
+  "newText": "[Your Turn] This Character gains +1000 power for each of your [Kung Fu Jugon].",
+  "note": "",
+  "alsoParallel": true
+ },
+ {
+  "date": "October 23, 2026",
+  "cardNo": "EB05-033",
+  "name": "Nico Robin",
+  "parallel": false,
+  "oldText": "O-Robi",
+  "newText": "Nico Robin",
+  "note": "",
+  "alsoParallel": true
+ },
+ {
   "date": "May 16, 2025",
   "cardNo": "OP07-097",
   "name": "Vegapunk",

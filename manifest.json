@@ -9,8 +9,8 @@
    "sha256": "b55acfa462506866595b7fca9d51b0c8afceb21424b6d2606ba071127b283d7e"
   },
   "changelog.json": {
-   "bytes": 18670,
-   "sha256": "25aea2f7fa897bc5b9c4558056c0d988eb66c89d9de4f51125e2a575dd313710"
+   "bytes": 19181,
+   "sha256": "0d4a928931a4ce84b08730c723ff6548e60b4d37d3ac8031b090ad0916e756c3"
   },
   "comprehensive_rules.json": {
    "bytes": 70848,
@@ -45,7 +45,7 @@
    "sha256": "97088534b2f84759254f86f4edbaff2b036fbb1f3ee5f8bed97b0cd3354e631f"
   }
  },
- "generated": "2026-12-18T10:59:25Z",
+ "generated": "2026-12-20T10:14:46Z",
  "schema": 1,
  "sources": {
   "faq_op15-eb04.pdf": "20260313",

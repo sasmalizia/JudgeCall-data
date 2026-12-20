@@ -1,5 +1,19 @@
 [
  {
+  "date": "2026-12-19",
+  "title": "Version 0.15.7 · back between rules",
+  "app": [
+   "Rules: after tapping a rule number, the phone's Back button or gesture returns to the rule you came from, like the \"Back ·\" button."
+  ]
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Version 0.15.6 · back button",
+  "app": [
+   "The phone's Back button or gesture now works like in an app: it closes the open page (a card, an article, a window), then goes back to Home. Only from Home does it leave the app."
+  ]
+ },
+ {
   "date": "2026-12-18",
   "title": "Version 0.15.5 · news inside the app",
   "app": [

@@ -6,11 +6,11 @@
   },
   "cards.json": {
    "bytes": 1492821,
-   "sha256": "b55acfa462506866595b7fca9d51b0c8afceb21424b6d2606ba071127b283d7e"
+   "sha256": "3020be34127829d4420000b2dbcc9538adf414a128c7aec97cca53bab1329b0e"
   },
   "changelog.json": {
-   "bytes": 19181,
-   "sha256": "0d4a928931a4ce84b08730c723ff6548e60b4d37d3ac8031b090ad0916e756c3"
+   "bytes": 21166,
+   "sha256": "907bcec9b7bb85e89ad58f0dc7659d9e030d62eeefdbcfda271188d10ca285c6"
   },
   "comprehensive_rules.json": {
    "bytes": 70848,
@@ -45,7 +45,7 @@
    "sha256": "97088534b2f84759254f86f4edbaff2b036fbb1f3ee5f8bed97b0cd3354e631f"
   }
  },
- "generated": "2026-12-20T10:14:46Z",
+ "generated": "2026-12-22T10:45:18Z",
  "schema": 1,
  "sources": {
   "faq_op15-eb04.pdf": "20260313",

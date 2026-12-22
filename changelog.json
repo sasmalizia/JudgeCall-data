@@ -1,5 +1,45 @@
 [
  {
+  "date": "2026-12-22",
+  "title": "Version 0.17.1 · Discard a judge call",
+  "app": [
+   "Opened a judge call by mistake? \"Discard call\" is now at the bottom of every step. It asks for confirmation before deleting the call."
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Version 0.17.0 · New Home",
+  "app": [
+   "The Home is now in groups: the round with its timer, the four things you do at the table (judge call, no show, time extension, deck check), what you look up, and what you read between rounds.",
+   "Each table action has its own colour and says what it does. The round number is changed inside the round panel."
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Version 0.16.2 · Settings as a menu",
+  "app": [
+   "Settings is now a menu: each category shows its current values and opens its own page. On computers the menu stays on the left, next to the open category."
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Version 0.16.1 · Deck check in Tools",
+  "app": [
+   "Tools now has two tabs: Timer and Deck check. Deck check holds both the clock with its checklist and the decklist check, and a pasted list stays while you move around.",
+   "On computers the section is now called Tools, as on phones (it was Timer). Home has one Deck check button that opens it."
+  ]
+ },
+ {
+  "date": "2026-12-22",
+  "title": "Version 0.16.0 · decklists, deck checks and keywords",
+  "app": [
+   "Decklist (Home): paste a list with card numbers to check the 50 cards, the 4-copy limit, colors, Leader deck-building rules, the ban list and the Standard blocks.",
+   "Deck check (Home): a clock and a checklist for both players; at the end the time spent becomes the table's extension.",
+   "Keywords (Home): every keyword with its definition from the Comprehensive Rules. In a card's text, tap [Blocker], [Trigger] and the others to read it.",
+   "Cards: 78 cards now show their updated Block Number (official updates and reprints), the one that counts for Standard."
+  ]
+ },
+ {
   "date": "2026-12-19",
   "title": "Version 0.15.7 · back between rules",
   "app": [

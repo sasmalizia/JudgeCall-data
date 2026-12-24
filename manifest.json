@@ -9,12 +9,12 @@
    "sha256": "3020be34127829d4420000b2dbcc9538adf414a128c7aec97cca53bab1329b0e"
   },
   "changelog.json": {
-   "bytes": 21166,
-   "sha256": "907bcec9b7bb85e89ad58f0dc7659d9e030d62eeefdbcfda271188d10ca285c6"
+   "bytes": 21669,
+   "sha256": "3326c9fcb4c53a6cfd17332fd47cafaf4627d0024ff0de8bc999f931c12c6189"
   },
   "comprehensive_rules.json": {
-   "bytes": 70848,
-   "sha256": "872ed4afe8b933a52d259ef1d5f86c7cf2e06c9f435415e43d85562b61b7024e"
+   "bytes": 70870,
+   "sha256": "e7a50b2f9cb2748efe2b31891a75ccc84068af517649214f5e7ef6ae265ca553"
   },
   "errata.json": {
    "bytes": 82132,
@@ -45,7 +45,7 @@
    "sha256": "97088534b2f84759254f86f4edbaff2b036fbb1f3ee5f8bed97b0cd3354e631f"
   }
  },
- "generated": "2026-12-22T10:45:18Z",
+ "generated": "2026-12-24T11:24:20Z",
  "schema": 1,
  "sources": {
   "faq_op15-eb04.pdf": "20260313",
@@ -99,7 +99,7 @@
   "qa_st-36.pdf": "20260717",
   "qa_st-37.pdf": "20261211",
   "qa_st-38.pdf": "20261211",
-  "rule_comprehensive.pdf": "20260828",
+  "rule_comprehensive.pdf": "20261224",
   "tournament_rules_manual.pdf": "20260116"
  }
 }

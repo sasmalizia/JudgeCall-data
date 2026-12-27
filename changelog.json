@@ -1,5 +1,31 @@
 [
  {
+  "date": "2026-12-26",
+  "title": "Version 0.19.0 · New look for Table judge",
+  "app": [
+   "Table judge now looks like the table: DON!! are cards, upright when active and turned sideways when used, and Life and hand show their cards next to the number.",
+   "Pass turn is a Log Pose: its needle points to the active player and turns when you pass.",
+   "On computers and tablets the latest events are listed under the two players. On small phones both players fit better on the screen."
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Version 0.18.1 · Table judge fix",
+  "app": [
+   "Table judge: the Decision button now changes as soon as you tap it (start, stop, then log or reset)."
+  ]
+ },
+ {
+  "date": "2026-12-26",
+  "title": "Version 0.18.0 · Table judge",
+  "app": [
+   "New: Table judge (Home, and the table icon in Tools) to follow one match. Life, hand, DON!!, once-per-turn markers, games won and turns for both players, in one screen with big buttons.",
+   "Pass Turn records how long the turn took and the table at that moment, then starts the next turn: DON!! refreshed, 2 new DON!!, 1 card drawn (you can turn this off in the menu).",
+   "Incident saves the time and the whole table in one tap; add a note then or later. Undo goes back many steps. The log can be copied or shared for the Head Judge.",
+   "The round clock is the same as in Tools, and the match is saved on your device if you close the app."
+  ]
+ },
+ {
   "date": "2026-12-24",
   "title": "Data update",
   "changes": [

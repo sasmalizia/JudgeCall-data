@@ -1,6 +1,13 @@
 [
  {
   "date": "2026-12-26",
+  "title": "Version 0.19.1 · Delete a table",
+  "app": [
+   "Table judge has a bin button that deletes the table (counters and log) and goes back to the start screen. It asks for confirmation and can copy the log first. On very small phones it is in the ⋮ menu."
+  ]
+ },
+ {
+  "date": "2026-12-26",
   "title": "Version 0.19.0 · New look for Table judge",
   "app": [
    "Table judge now looks like the table: DON!! are cards, upright when active and turned sideways when used, and Life and hand show their cards next to the number.",

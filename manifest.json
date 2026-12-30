@@ -9,12 +9,12 @@
    "sha256": "3020be34127829d4420000b2dbcc9538adf414a128c7aec97cca53bab1329b0e"
   },
   "changelog.json": {
-   "bytes": 23411,
-   "sha256": "97e9ec2d99c20597ae3c6c55a198e2da33ace2421d54387f4512a95b1f32abae"
+   "bytes": 25803,
+   "sha256": "51c94c978132abcd5417ebc0f6c1a379611ddfb05076492fd5bebcd7c675d654"
   },
   "comprehensive_rules.json": {
    "bytes": 70870,
-   "sha256": "e7a50b2f9cb2748efe2b31891a75ccc84068af517649214f5e7ef6ae265ca553"
+   "sha256": "31c7f0a3cfe04e27e7e88e3aacb2917a2c573fc656d95ad0a4cd66d28f4ed62f"
   },
   "errata.json": {
    "bytes": 82132,
@@ -45,7 +45,7 @@
    "sha256": "97088534b2f84759254f86f4edbaff2b036fbb1f3ee5f8bed97b0cd3354e631f"
   }
  },
- "generated": "2026-12-26T18:07:55Z",
+ "generated": "2026-12-29T18:23:54Z",
  "schema": 1,
  "sources": {
   "faq_op15-eb04.pdf": "20260313",

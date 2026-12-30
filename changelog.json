@@ -1,5 +1,37 @@
 [
  {
+  "date": "2026-12-29",
+  "title": "Version 0.20.2 · Smoother swipe",
+  "app": [
+   "Swiping between sections on phones is now fluid: the page follows your finger, with the next one coming in beside it. Let go early and it slides back."
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Version 0.20.1 · Swipe between sections",
+  "app": [
+   "On phones, swipe left or right from the middle of the screen to move between Rules, Cards, Home, Tools and Notes. In Rules and Tools the swipe goes through their tabs first, then on to the next section."
+  ]
+ },
+ {
+  "date": "2026-12-29",
+  "title": "Version 0.20.0 · Gundam Card Game",
+  "app": [
+   "JudgeCall now covers two games: choose One Piece or Gundam on the first page. Your choice is remembered, so next time the app opens straight on your game. \"Change game\" (Home, or the side menu on computers) goes back to the choice.",
+   "Gundam: Comprehensive Rules, Tournament Rules Manual, Floor Rules and the official rules Q&A, all searchable and with tappable rule numbers.",
+   "Gundam: all cards with images, card FAQ, errata, ban list, keywords, penalty guide and news from the official website.",
+   "Gundam at the table: guided judge call, no shows, time extensions, end of round procedure, deck check and decklist check.",
+   "Gundam Table judge: Shields, Base HP, Resources (active, rested and EX), player Lv., hand and once-per-turn markers, with turn clock, incidents, undo and log. At time it counts the right number of extra turns (3 or 2) and shows the tiebreak.",
+   "Each game has its own look: Gundam is white, blue, red and yellow, with its own emblem.",
+   "Notes, favorites and deck checks are kept separately for each game. The round timer is shared. If tables still have a time extension running, the app asks before you change game.",
+   "On the web, both games are saved for offline use after the first visit, so you can change game without a connection.",
+   "Rules shows the name of the game under the title, and One Piece now has the official rules Q&A there too.",
+   "Rules on computers: the Contents list now scrolls along with the text you are reading.",
+   "Notes backups remember their game: a One Piece backup can no longer replace your Gundam notes, or the other way round.",
+   "One Piece: three Comprehensive Rules (8-3-1-3-1, 10-2-13-4 and 10-2-13-5) had scrambled text and are now correct."
+  ]
+ },
+ {
   "date": "2026-12-26",
   "title": "Version 0.19.1 · Delete a table",
   "app": [
